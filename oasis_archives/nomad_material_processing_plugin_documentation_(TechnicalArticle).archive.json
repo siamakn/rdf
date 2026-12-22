@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Material Processing Plugin Documentation (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Material Processing Plugin Documentation (Technical Article)",
+    "title": "NOMAD Material Processing Plugin Documentation",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-material-processing/",
+    "language": "en",
+    "description": "Welcome to the official documentation for the NOMAD Material Processing Plugin! This plugin provides NOMAD schemas, readers, and parsers for data of materials science synthesis processes in alignment with the FAIR (Findable, Accessible, Interoperable, and Reusable) principles. It serves as a community or standard plugin, offering commonly used schemas and classes/sections for material processing data that can be shared across a community.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NOMAD Plugins",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Materials Processing"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-03-23",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-material-processing"
+      }
+    ]
+  }
+}

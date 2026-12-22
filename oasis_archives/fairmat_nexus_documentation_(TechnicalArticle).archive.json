@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat NeXus documentation (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat NeXus documentation (Technical Article)",
+    "title": "FAIRmat NeXus documentation",
+    "identifier": "https://fairmat-nfdi.github.io/pynxtools/",
+    "language": "en",
+    "description": "Within FAIRmat, we are extending the NeXus data format standard to support the FAIR data principles for experimental data in materials science (covering solid-state physics and the chemical physics of solids, as well as materials engineering). This is the documentation for both our contribution to the NeXus standard and for our tools for data conversion and verification.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NeXus"
+    ],
+    "keyword": [
+      "pynxtools",
+      "NeXus Ontology",
+      "NeXus Data Converter",
+      "NeXus data modeling"
+    ],
+    "date_created": "2025-06-20",
+    "date_modified": "2025-06-20",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/pynxtools"
+      }
+    ]
+  }
+}

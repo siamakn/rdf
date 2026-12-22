@@ -196,3 +196,7 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Output of jsonld_to_nomad_archives.py
+nomad_archives/
+import_log.jsonl

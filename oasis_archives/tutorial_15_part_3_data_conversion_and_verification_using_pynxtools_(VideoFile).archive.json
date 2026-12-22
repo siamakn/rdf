@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "Tutorial 15 Part 3 - Data conversion and verification using pynxtools (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Tutorial 15 Part 3 - Data conversion and verification using pynxtools (Video File)",
+    "title": "Tutorial 15 Part 3 - Data conversion and verification using pynxtools",
+    "identifier": "https://www.youtube.com/watch?v=Xdgh99S91Qg",
+    "language": "en",
+    "description": "In this third part, Ron Hildebrandt demonstrates data conversion and verification using pynxtools.\n\nYou can find the slides used under this link: https://box.hu-berlin.de/d/2f8ee9e64e...\n\nYou can find the documents relevant to this part here: https://events.fairmat-nfdi.eu/event/...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 15: Use of pynxtools...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since this video was recorded.\n\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\nChapters:\n00:00:00 Introduction\n00:01:59 Generation of NeXus files\n00:13:30 pynxtools\n00:52:48 Verification by pynxtools",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "NeXus"
+    ],
+    "keyword": [
+      "pynxtools",
+      "NeXus Ontology",
+      "NeXus data modeling"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2024-11-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWascr_J2W54SmNE6wrLxR5"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://box.hu-berlin.de/d/2f8ee9e64edf4d8a90d3/files/?p=%2FRon%20Hildebrandt%20Data%20conversion%20and%20verification%20using%20pynxtools.pdf"
+      }
+    ]
+  }
+}

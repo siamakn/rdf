@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Configure an Oasis (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Configure an Oasis (Technical Article)",
+    "title": "Configure an Oasis",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/oasis/configure.html",
+    "language": "en",
+    "description": "This guide provides a comprehensive overview of how to configure and deploy a NOMAD Oasis, a standalone installation of the NOMAD software for managing and sharing materials science data. It explains how to set up an Oasis using the official distribution template, configure core services via Docker Compose, integrate user management with Keycloak, and register the Oasis with FAIRmat. Additional topics include plugin integration, local and centralized authentication, logging, privacy options, and troubleshooting common deployment issues.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Oasis Installation",
+      "Oasis Configuration"
+    ],
+    "keyword": [
+      "Install Oasis",
+      "Configure Oasis"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-05-09",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

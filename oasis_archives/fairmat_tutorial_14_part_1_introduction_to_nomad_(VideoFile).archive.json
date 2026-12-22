@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 14 Part 1: Introduction to NOMAD (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 14 Part 1: Introduction to NOMAD (Video File)",
+    "title": "FAIRmat Tutorial 14 Part 1: Introduction to NOMAD",
+    "identifier": "https://www.youtube.com/watch?v=Al_wY2eqn6g",
+    "language": "en",
+    "description": "Joseph Rudzinski introduces the NOMAD software and repository in this first part of the 14th FAIRmat Tutorial.\n\nThe GitHub repository contains material used and provided during the tutorial: https://fairmat-nfdi.github.io/fairma...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 14: Developing schem...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00:00 Introduction\n00:00:38 What is FAIRmat?\n00:02:44 The NOMAD software\n00:07:13 New NOMAD features\n00:12:11 What is next?\n00:13:58 Tutorial overview",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Explore"
+    ],
+    "keyword": [
+      "Introduction",
+      "Filter Menu",
+      "Dashboard",
+      "Widgets"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2024-07-30",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDXiHpOKpRN_Phv14Qdqg7lp"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://box.hu-berlin.de/f/285129802164464eb62f/"
+      }
+    ]
+  }
+}

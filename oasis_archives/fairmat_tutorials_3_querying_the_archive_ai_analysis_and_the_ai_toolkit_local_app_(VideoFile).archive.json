@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorials 3: Querying the Archive, AI analysis, and the AI-toolkit local app (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorials 3: Querying the Archive, AI analysis, and the AI-toolkit local app (Video File)",
+    "title": "FAIRmat Tutorials 3: Querying the Archive, AI analysis, and the AI-toolkit local app",
+    "identifier": "https://www.youtube.com/watch?v=rMGKO07Wn70",
+    "language": "en",
+    "description": "Luigi Sbailò demonstrates: Querying the Archive, Artificial-Intelligence analysis, and (23:40) introducing the AI-toolkit local app\n\nLink to the notebook discussed in the video:\nhttps://nomad-lab.eu/prod/analytics/p...\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 3:    • FAIRmat Tutorials 3: Introduction to ...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Advanced",
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "API",
+      "AI",
+      "Analyze"
+    ],
+    "keyword": [
+      "AI Toolkit",
+      "NORTH",
+      "Simulation"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2022-04-06",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWZS2Gacn92Jyl8NA-FY1z2"
+      }
+    ]
+  }
+}

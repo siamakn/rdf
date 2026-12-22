@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to use ELNs (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to use ELNs (Video File)",
+    "title": "How to use ELNs",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/manage/eln.html",
+    "language": "en",
+    "description": "This guide explains how to create and manage entries using NOMAD�s Electronic Lab Notebooks (ELNs). It covers manual ELN entry creation, defining custom ELN schemas, and importing data from external ELN providers such as elabFTW, Labfolder, Chemotion, and OpenBIS. Users learn how to enhance data with structured metadata and benefit from NOMAD�s schema-based interoperability. Integration workflows are outlined for each third-party ELN, including authentication, upload steps, and metadata mapping. Some features are under development and subject to future updates.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "ELN"
+    ],
+    "keyword": [
+      "Custom YAML Schema",
+      "Built-in Schema"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2024-11-06",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs"
+      }
+    ]
+  }
+}

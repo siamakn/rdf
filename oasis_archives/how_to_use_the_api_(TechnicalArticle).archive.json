@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "How to use the API (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to use the API (Technical Article)",
+    "title": "How to use the API",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/programmatic/api.html",
+    "language": "en",
+    "description": "This guide explains how to access NOMAD's RESTful APIs for querying, retrieving, and interacting with structured data. It covers methods using web browsers, curl, Pythons requests library, and the NOMAD Python package. It also explains search queries, pagination, authentication (including token handling), and retrieving raw or processed archive data. Advanced usage includes working with entry metadata, archive sections, and creating user groups via API. The guide is designed to help both beginners and experienced developers efficiently interface with NOMAD programmatically.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API"
+    ],
+    "keyword": [
+      "Pagination",
+      "User Groups",
+      "Authentication",
+      "Download Data",
+      "Query Data",
+      "Manage Members",
+      "Upload Data",
+      "Create Dataset"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-14",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

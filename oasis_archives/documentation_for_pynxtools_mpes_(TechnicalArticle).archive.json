@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "entry_name": "Documentation for pynxtools-mpes (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Documentation for pynxtools-mpes (Technical Article)",
+    "title": "Documentation for pynxtools-mpes",
+    "identifier": "https://fairmat-nfdi.github.io/pynxtools-mpes/",
+    "language": "en",
+    "description": "pynxtools-mpes is a free, and open-source data software for harmonizing multidimensional photoemission spectroscopy (MPES) data and metadata for research data management using NeXus.\n\npynxtools-mpes is a plugin for pynxtools for reading, translating, and standardizing MPES data from different sources such that it is compliant with the NeXus application definition NXmpes. In addition, it also supports the specialized application definition NXmpes_arpes for angle-resolved photoemission spectroscopy (ARPES) experiments.\n\npynxtools-mpes is developed both as a standalone reader and as a tool within NOMAD, which is the open-source data management platform for materials science we are developing within FAIRmat.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NeXus",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "multidimensional photoemission spectroscopy (MPES)",
+      "NeXus Ontology",
+      "NeXus Data Converter",
+      "NeXus data modeling"
+    ],
+    "date_created": "2025-06-20",
+    "date_modified": "2025-06-18",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/pynxtools-mpes"
+      }
+    ]
+  }
+}

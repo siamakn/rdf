@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "entry_name": "H5MD-NOMAD: A flexible data-storage schema for uploading molecular simulations to NOMAD (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "H5MD-NOMAD: A flexible data-storage schema for uploading molecular simulations to NOMAD (Technical Article)",
+    "title": "H5MD-NOMAD: A flexible data-storage schema for uploading molecular simulations to NOMAD",
+    "identifier": "https://fairmat-nfdi.github.io/AreaC-DOC-H5MD-for-NOMAD/",
+    "language": "en",
+    "description": "This repository contains documentation describing how to adapt the H5MD schema for storing molecular dynamics data into a format suitable for upload to NOMAD.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Develop NOMAD",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "H5MD",
+      "Simulation",
+      "Molecular Dynamics",
+      "Write Schema Package",
+      "Write Parser",
+      "Write Normalizer",
+      "Write App",
+      "NOMAD Contribution"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2023-09-01",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaC-DOC-H5MD-for-NOMAD"
+      }
+    ]
+  }
+}

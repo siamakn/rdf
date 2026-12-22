@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to write an example upload (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write an example upload (Technical Article)",
+    "title": "How to write an example upload",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/example_uploads.html",
+    "language": "en",
+    "description": "This guide explains how to create example uploads in NOMAD using the plugin system. Example uploads provide users with ready-to-use datasets for demonstration, education, or testing purposes. The guide covers how to define an ExampleUploadEntryPoint, how to structure and register the upload, and different ways to include datasuch as embedding it in the plugin, downloading from external URLs, or dynamically generating it with custom code. Example uploads appear in the NOMAD GUI and can be instantiated by users with a single click.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Write Example Upload"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-03-21",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

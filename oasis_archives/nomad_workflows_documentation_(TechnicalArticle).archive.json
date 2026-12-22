@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Workflows Documentation (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Workflows Documentation (Technical Article)",
+    "title": "NOMAD Workflows Documentation",
+    "identifier": "https://fairmat-nfdi.github.io/AreaC-DOC-workflows/",
+    "language": "en",
+    "description": "This repository has been archived in favour of a general AreaC documentation page. The new repository can be found in FAIRmat-NFDI/AreaC-DOC.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Develop NOMAD",
+      "Oasis Customization",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Workflows"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2023-08-28",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaC-DOC-workflows"
+      }
+    ]
+  }
+}

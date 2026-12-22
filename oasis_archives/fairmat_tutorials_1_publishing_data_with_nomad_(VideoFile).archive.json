@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat tutorials 1: Publishing data with NOMAD (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat tutorials 1: Publishing data with NOMAD (Video File)",
+    "title": "FAIRmat tutorials 1: Publishing data with NOMAD",
+    "identifier": "https://www.youtube.com/watch?v=3rVvfYoUbO0",
+    "language": "en",
+    "description": "This is one part of our first set of tutorials \"Publishing and Exploring Data with NOMAD\" \nand is part of the FAIRmat tutorial series.\n\nExample data:\nhttps://www.dropbox.com/scl/fi/wh812tuoc3615eprp5r0t/tutorial_files.zip?rlkey=yoxz3gtbburodcgqyzivhwoix&e=1&dl=0\n\nThe official NOMAD version:\nhttps://nomad-lab.eu/prod/v1/gui/abou...\n\nThe test installation of NOMAD. You can use our test installation of NOMAD, if you want to publish data and create DOIs. Everything you do here, we will later delete again:\nhttps://nomad-lab.eu/prod/v1/test\n\nThe FAIRmat tutorial: Publishing and Exploring Data with NOMAD homepage:\nhttps://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nExercises:\n\n    Create a NOMAD account. You can use any NOMAD link; they are all connected to the same user management.\n    Upload the example data! Compare the files with the entries that were created.\n    Delete the upload!\n    Upload the example using the command line and curl!\n    Select an entry, look at the raw files, archive, and logs tab!\n    Select a few entries and edit them! You can set comments, references, and co-authors.\n    Use this method to create a dataset!\n    Go to \"Publish/Search your data\" and use the search interface to explore the uploaded data! Do you see your dataset?\n    Publish the upload! Only do this on the test installation.\n    Find the dataset on the datasets page and assign a DOI! Only do this on the test installation.\n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Publish"
+    ],
+    "keyword": [
+      "login",
+      "register",
+      "Introduction",
+      "Upload Data",
+      "Create Dataset",
+      "Get DOI",
+      "Manage Members",
+      "Supported Files",
+      "Filter Menu"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2022-02-01",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDU5Hy3ohE4OH4b3GdH0S3zO"
+      }
+    ]
+  }
+}

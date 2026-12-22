@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "entry_name": "Guiding through the steps for documenting research using NOMAD ELN functionality (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Guiding through the steps for documenting research using NOMAD ELN functionality (Video File)",
+    "title": "Guiding through the steps for documenting research using NOMAD ELN functionality",
+    "identifier": "https://www.youtube.com/watch?v=Q4ruqCOAZ2o",
+    "language": "en",
+    "description": "In this fourth part, Siamak Nakhaie shows how to use NOMAD's Electronic Lab Notebook (ELN) functionality to effectively record experiments. You will learn how to create entries for substances and instruments, record samples along with their processing conditions, and the various measurements that make up your experiments.\n\n🖥️📊 Follow the tutorial on the NOMAD platform:\nhttps://nomad-lab.eu/prod/v1/gui/sear...\n\nChapters:\n00:00:00 Introduction and overview of an example use case documentation\n00:03:27 Using NOMAD's built-in templates for documentation\n00:15:11 Exploring entries in your ELN\n00:18:33 Creating custom ELN templates in NOMAD\n00:28:44 Using the built-in tabular parser to read CSV files\n00:44:35 Integrating the tabular parser with custom ELN templates\n\n🎞️ TUTORIAL PLAYLIST\nThis video is part of FAIRmat Tutorial 16 on using NOMAD to manage materials-science research data.\nWatch the rest of the tutorial at:\n   • FAIRmat Tutorial 16: Getting started ...  \n\n📄 TUTORIAL DOCUMENTATION\nFollow along with the full tutorial guide here:\n🔗 https://fairmat-nfdi.github.io/FAIRma...\n\n📁 DOWNLOAD SLIDES & EXAMPLE FILES\nThe slides presented in this video can be found at this link: \nhttps://events.fairmat-nfdi.eu/event/...\nThe example files used in this video can be found at this link:\nhttps://github.com/FAIRmat-NFDI/FAIRm...\n\n💬 JOIN OUR COMMUNITY ON DISCORD\nHave questions or want to connect with other researchers using NOMAD?\nJoin the NOMAD Discord server and be part of the conversation!\n🔗   / discord  \n\n⚠️ Disclaimer: NOMAD is under continuous development based on input and feedback from the scientific community. Therefore, features, services, or interface may have changed since this video was recorded.\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\nThis tutorial was held online on February 26, 2025, as part of the FAIRmat Tutorials series.\nEvent page: https://events.fairmat-nfdi.eu/event/34/\nMore information about the FAIRmat tutorial series can be found on our website: https://www.fairmat-nfdi.eu/fairmat/o...",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY",
+      "MIT License"
+    ],
+    "subject": [
+      "ELN"
+    ],
+    "keyword": [
+      "Built-in Schema",
+      "Custom YAML Schema",
+      "Tabular Parser YAML"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2025-04-01",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVxKMHqsksxSRAnQCVq-iPI"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/FAIRmat-tutorial-16/blob/main/tutorial_16_materials/all_slides/Tutorial_16_part_4_slides.pdf"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/FAIRmat-tutorial-16/T16_6/T16_6_document_your_research.html"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/FAIRmat-tutorial-16/T16_7/T16_7_create_custom_eln_templates.html"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/FAIRmat-tutorial-16/T16_8/T16_8_write_a_custom_parser.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "entry_name": "Awesome Materials Properties Data Models (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Awesome Materials Properties Data Models (Technical Article)",
+    "title": "Awesome Materials Properties Data Models",
+    "identifier": "https://github.com/FAIRmat-NFDI/awesome-materials-properties-data-models",
+    "language": "en",
+    "description": "A curated list of resources for data models and ontologies related to materials science and materials properties.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "Git Repo"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Data Modeling"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2024-06-05"
+  }
+}

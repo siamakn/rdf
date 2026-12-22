@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "List of NOMAD tutorials (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "List of NOMAD tutorials (Technical Article)",
+    "title": "List of NOMAD tutorials",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/tutorials.html",
+    "language": "en",
+    "description": "This reference page provides a chronological list of NOMAD and FAIRmat tutorials covering key topics in research data management (RDM), FAIR data principles, electronic lab notebooks (ELNs), plugin development, molecular simulations, and more. Each tutorial includes a title, date, event link, and a short summary of the covered topics, helping users to find hands-on learning resources for using the NOMAD platform effectively.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-10-17",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

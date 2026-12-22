@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 13 Part 2: NOMAD’s Base Sections and Built in schemas for ELN (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 13 Part 2: NOMAD’s Base Sections and Built in schemas for ELN (Video File)",
+    "title": "FAIRmat Tutorial 13 Part 2: NOMAD’s Base Sections and Built in schemas for ELN",
+    "identifier": "https://www.youtube.com/watch?v=e8IRXg9YdVI",
+    "language": "en",
+    "description": "In this second part of the 12th FAIRmat Tutorial, Andrea Albino and Sarthak Kapoor demonstrate NOMAD's base sections and its built in schemas.\n\nGitHub Repository: https://github.com/FAIRmat-NFDI/AreaA-Examples/tree/main/tutorial13\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 13: NOMAD for Experi...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00 Outline\n00:39 Research Data Management\n03:11 Base Classes\n05:29 Schema and Templates\n06:38 Implementing Structured Data\n09:06 Built-in Classes\n10:00 Custom Schema\n11:00 User Defined Plugin\n12:22 Community Plugins\n13:06 Hands-on Tutorial\n45:12 Summary and closing remarks",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "ELN"
+    ],
+    "keyword": [
+      "Built-in Schema",
+      "Custom YAML Schema",
+      "Base Section"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2025-05-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVhfYbSU537bxdKI7oIbIT3"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaA-Examples/blob/main/tutorial13/Tutorial13_NOMAD_15-05-24.pdf"
+      }
+    ]
+  }
+}

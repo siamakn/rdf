@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Exploring Data in NOMAD (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Exploring Data in NOMAD (Technical Article)",
+    "title": "Exploring Data in NOMAD",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/explore.html",
+    "language": "en",
+    "description": "This tutorial introduces users to NOMADs data exploration features, focusing on how to search, filter, and analyze materials-science data using the EXPLORE interface. It explains the use of filters, the search bar, and customizable widgets such as histograms, scatter plots, and periodic tables. Through real-world exampleslike finding alternative ETL materials for solar cells or studying Sn-based perovskite devicesusers learn how to construct complex queries, visualize results, and interpret data within NOMADs interactive dashboards.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Explore"
+    ],
+    "keyword": [
+      "Filter Menu",
+      "Dashboard",
+      "Widgets"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

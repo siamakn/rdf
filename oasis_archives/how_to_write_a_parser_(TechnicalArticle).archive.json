@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to write a parser (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write a parser (Technical Article)",
+    "title": "How to write a parser",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/parsers.html",
+    "language": "en",
+    "description": "This guide explains how to write a custom parser in NOMAD using the plugin system. It walks you through creating a ParserEntryPoint, implementing a Parser or MatchingParser class, defining file matching rules, and populating the NOMAD archive with extracted data. The document also covers best practices for parsing text files using regular expressions, working with the NOMAD metainfo system, and integrating schema extensions. Both command-line and Python-based parser execution are demonstrated, enabling developers to test and deploy custom data ingestion workflows.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Write Parser"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-03-21",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Documentation: Computational Calculations (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Documentation: Computational Calculations (Technical Article)",
+    "title": "NOMAD Documentation: Computational Calculations",
+    "identifier": "https://fairmat-nfdi.github.io/AreaC-DOC/",
+    "language": "en",
+    "description": "Welcome to the NOMAD documentation for Computational Materials Scientists, where you can find information about how to benefit from using NOMAD to upload and publish data, find and download data, perform complex queries and apply Data Science techniques, as well as develop the current infrastructure for parsers, normalizers, filters and searches, and visualizations. Each main section on the left is self-contained, so that it can independently be browsed through to learn one of the aforementioned aspects. \n\nRepository containing the Area C specific documentation for using NOMAD for computational data.\n\nWe organized the information in correlated sections:\n\n    Uploading and publishing your data in NOMAD.\n    Custom schemas for new features.\n    Writing a parser plugin.\n    Normalizing the parsed metadata.\n    Querying and performing Data Science with NOMAD.\n    Visualizing properties in the entry page.\n    Defining filters for searches.\n    Current features.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Publish",
+      "Explore",
+      "Analyze",
+      "NOMAD Plugins",
+      "Oasis Customization"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Workflows",
+      "Write Normalizer",
+      "Write Parser",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2023-02-28",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaC-DOC"
+      }
+    ]
+  }
+}

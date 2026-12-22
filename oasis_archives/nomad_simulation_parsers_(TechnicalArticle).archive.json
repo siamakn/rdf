@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "nomad-simulation-parsers (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "nomad-simulation-parsers (Technical Article)",
+    "title": "nomad-simulation-parsers",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-parser-plugins-simulation/",
+    "language": "en",
+    "description": "A repository for housing NOMAD's collection of simulation parser plugins.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Simulation"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-19",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-parser-plugins-simulation"
+      }
+    ]
+  }
+}

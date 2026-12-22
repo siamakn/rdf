@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 13 Part 3: Schema & Plugin development (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 13 Part 3: Schema & Plugin development (Technical Article)",
+    "title": "FAIRmat Tutorial 13 Part 3: Schema & Plugin development",
+    "identifier": "https://www.youtube.com/watch?v=c99XEC6GPfE",
+    "language": "en",
+    "description": "In this third part of the 12th FAIRmat Tutorial, Hampus Näsström showcases the process for developing schemas and plugins for NOMAD.\n\nGitHub Repository: https://github.com/FAIRmat-NFDI/AreaA-Examples/tree/main/tutorial13\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 13: NOMAD for Experi...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00 Introduction\n03:18 Developing a NOMAD Plugin\n04:23 Prerequisites\n05:15 Outline\n06:13 Creating a Git(Hub) repository\n08:00 Generate the plugin structure\n17:32 Setting up the python enviroment\n25:08 Creating a yaml schema\n36:31 Adding a normalize function\n46:04 Running the normalize function\n58:34 Summary and closing remarks",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Oasis Customization",
+      "NOMAD Plugins",
+      "Oasis Installation"
+    ],
+    "keyword": [
+      "Install Plugin",
+      "Develop Plugin",
+      "Install Oasis",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-06-11",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVhfYbSU537bxdKI7oIbIT3"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "file:///C:/Users/siamak/Downloads/Tutorial13_NOMAD_15-05-24.pdf"
+      }
+    ]
+  }
+}

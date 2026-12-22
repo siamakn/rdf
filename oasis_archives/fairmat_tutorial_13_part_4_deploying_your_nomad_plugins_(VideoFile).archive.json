@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 13 Part 4: Deploying your NOMAD plugins (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 13 Part 4: Deploying your NOMAD plugins (Video File)",
+    "title": "FAIRmat Tutorial 13 Part 4: Deploying your NOMAD plugins",
+    "identifier": "https://www.youtube.com/watch?v=8rh2FzufUoU",
+    "language": "en",
+    "description": "In this fourth part of the 12th FAIRmat Tutorial, Hampus Näsström demonstrates how to deploy your own NOMAD plugins. \n\nGitHub Repository: https://github.com/FAIRmat-NFDI/AreaA-Examples/tree/main/tutorial13\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 13: NOMAD for Experi...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00 Introduction\n02:02 Prerequisites\n02:57 Outline\n03:22 Create a Docker image\n05:23 Add the plugin\n08:39 Update permissions\n10:26 Run the OASIS\n25:21 Summary and closing remarks",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Oasis Customization",
+      "Oasis Installation",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Install Plugin",
+      "Install Oasis"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-06-11",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVhfYbSU537bxdKI7oIbIT3"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaA-Examples/blob/main/tutorial13/Tutorial13_NOMAD_15-05-24.pdf"
+      }
+    ]
+  }
+}

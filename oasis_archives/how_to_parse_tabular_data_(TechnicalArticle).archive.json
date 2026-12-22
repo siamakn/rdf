@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "How to parse tabular data (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to parse tabular data (Technical Article)",
+    "title": "How to parse tabular data",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/tabular.html",
+    "language": "en",
+    "description": "This guide explains how to use NOMADs built-in tabular parser to import and structure data from Excel and CSV files. It covers different parsing modes (by column, row, and nested sections), schema annotations, and how to define paths and quantities for automatic data population. The tutorial also demonstrates how to manage multiple entries, use custom YAML schemas, and link data across sections using referencesenabling efficient data handling for experimental inventories, measurements, and structured archives.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Publish",
+      "ELN"
+    ],
+    "keyword": [
+      "Tabular Data",
+      "Tabular Parser YAML",
+      "Excel",
+      "CSV"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-06-26",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

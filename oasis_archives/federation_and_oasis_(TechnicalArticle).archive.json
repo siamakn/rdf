@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Federation and Oasis (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Federation and Oasis (Technical Article)",
+    "title": "Federation and Oasis",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/oasis.html",
+    "language": "en",
+    "description": "This page introduces NOMAD Oasis, a decentralized and customizable installation of the NOMAD platform. It explains why a federated infrastructure benefits data sovereignty, local resource utilization, and domain-specific customization. The document outlines use cases across academia, industry, and research consortia, and describes how data can be transferred between Oases and the central NOMAD. It also provides details about the bundle-based transfer system, current limitations, and plans for improving trust, interoperability, and partial metadata exchange within a federated NOMAD network.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction",
+      "Install Oasis"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-05-23",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "Introduction to NOMAD public service and its main functionalities (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Introduction to NOMAD public service and its main functionalities (Video File)",
+    "title": "Introduction to NOMAD public service and its main functionalities",
+    "identifier": "https://www.youtube.com/watch?v=xqtUZBt6_co",
+    "language": "en",
+    "description": "In this first part, Adrianna Wojas gives an introduction to the NOMAD public service and its main functionalities.\n\n🖥️📊 Follow the tutorial on the NOMAD platform:\nhttps://nomad-lab.eu/prod/v1/gui/sear...\n\nChapters:\n00:00:00 Tutorial overview\n00:02:42 Introduction to NOMAD and support channels\n00:06:00 NOMAD core functionalities\n00:07:25 Live demonstration of NOMAD’s graphical user interface and features\n00:18:52 Summary\n\n🎞️ TUTORIAL PLAYLIST\nThis video is part of FAIRmat Tutorial 16 on using NOMAD to manage materials-science research data.\nWatch the rest of the tutorial at:\n   • FAIRmat Tutorial 16: Getting started ...  \n\n📄 TUTORIAL DOCUMENTATION\nFollow along with the full tutorial guide here:\n🔗 https://fairmat-nfdi.github.io/FAIRma...\n\n📁 DOWNLOAD SLIDES \nThe slides presented in this video can be found at this link: \nhttps://events.fairmat-nfdi.eu/event/...\n\n💬 JOIN OUR COMMUNITY ON DISCORD\nHave questions or want to connect with other researchers using NOMAD?\nJoin the NOMAD Discord server and be part of the conversation!\n🔗   / discord  \n\n⚠️ Disclaimer: NOMAD is under continuous development based on input and feedback from the scientific community. Therefore, features, services, or interface may have changed since this video was recorded.\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\nThis tutorial was held online on February 26, 2025, as part of the FAIRmat Tutorials series.\nEvent page: https://events.fairmat-nfdi.eu/event/34/\nMore information about the FAIRmat tutorial series can be found on our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Explore"
+    ],
+    "keyword": [
+      "Introduction",
+      "Filter Menu"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2025-04-01",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVxKMHqsksxSRAnQCVq-iPI"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/FAIRmat-tutorial-16/commit/66fbd936523544d59a97ccc6d8a3e1e649451749"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 10: Workflows and how to link DFT and beyond-DFT calculations (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 10: Workflows and how to link DFT and beyond-DFT calculations (Video File)",
+    "title": "FAIRmat Tutorial 10: Workflows and how to link DFT and beyond-DFT calculations",
+    "identifier": "https://www.youtube.com/watch?v=wx24VFlfbWQ",
+    "language": "en",
+    "description": "In this tutorial, José Pizarro introduces workflows for electronic-structure data using NOMAD and how to link DFT and beyond-DFT calculations.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 10: FAIR electronic-...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Simulation",
+      "Workflows"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2023-07-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDUsgbVpSBaqsdTI77PYEPPM"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/AreaC-Tutorial10_2023/part4/"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/AreaC-Tutorial10_2023/part5/"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://www.fairmat-nfdi.eu/uploads/Area%20C/tutorial_mapping_out_the_space_of_density_functionals_1.pdf"
+      }
+    ]
+  }
+}

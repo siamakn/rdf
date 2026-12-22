@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 12: Hands-on Demonstration - Explore schemas, parsers, and data analysis (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 12: Hands-on Demonstration - Explore schemas, parsers, and data analysis (Video File)",
+    "title": "FAIRmat Tutorial 12: Hands-on Demonstration - Explore schemas, parsers, and data analysis",
+    "identifier": "https://www.youtube.com/watch?v=xFKFNVben08",
+    "language": "en",
+    "description": "In this second part of the 12th FAIRmat Tutorial, Lauri Himanen demonstrates applications in NOMAD and NOMAD Oasis.\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 12: Getting Started ...   \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/\n\nChapters:\n00:00 Introduction\n03:14 Start NOMAD, create an account, and log-in\n04:35 Creating the example upload and starting the Jupyter notebook\n10:17 Writing a data schema\n26:25 Writing a parser \n32:24 NOMAD plugins\n39:28 Processing, analysis, and visualization",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Oasis Customization",
+      "NOMAD Plugins",
+      "Analyze"
+    ],
+    "keyword": [
+      "NORTH",
+      "Write Normalizer",
+      "Write Parser",
+      "Write Schema Package",
+      "Develop Plugin",
+      "Base Section"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-03-28",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVuK5OcnPdToza2Ur_ki-It"
+      }
+    ]
+  }
+}

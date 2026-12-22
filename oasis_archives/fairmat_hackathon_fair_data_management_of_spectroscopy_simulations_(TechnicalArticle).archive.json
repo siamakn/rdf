@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Hackathon - FAIR Data Management of Spectroscopy Simulations (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Hackathon - FAIR Data Management of Spectroscopy Simulations (Technical Article)",
+    "title": "FAIRmat Hackathon - FAIR Data Management of Spectroscopy Simulations",
+    "identifier": "https://fairmat-nfdi.github.io/hackathon-fair-spectroscopy-data-2024/",
+    "language": "en",
+    "description": "This documentation page will provide foundational knowledge for creating parser plugins in NOMAD to manage computational data of spectroscopy simulations. We will use the nomad-simulations package to populate our data schema and extend it when needed. The steps are more general and can be used to create any parser plugin, but in here we will use examples specifically related with theoretical spectroscopy simulations.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Scientific Use Cases",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Simulation",
+      "Install Plugin",
+      "Develop Plugin",
+      "Parsers"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2024-08-29",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/hackathon-fair-spectroscopy-data-2024"
+      }
+    ]
+  }
+}

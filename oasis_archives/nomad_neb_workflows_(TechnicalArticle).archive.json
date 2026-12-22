@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "nomad-neb-workflows (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "nomad-neb-workflows (Technical Article)",
+    "title": "nomad-neb-workflows",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-neb-workflows/",
+    "language": "en",
+    "description": "A NOMAD plugin containing the section definitions of a standard Nudged Elastic Band (NEB) workflow.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NOMAD Plugins",
+      "Oasis Customization",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Nudged Elastic Band (NEB) workflow"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-06",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-neb-workflows"
+      }
+    ]
+  }
+}

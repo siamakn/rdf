@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "Download data (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Download data (Technical Article)",
+    "title": "Download data",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/programmatic/download.html",
+    "language": "en",
+    "description": "This how-to guide explains how to use the NOMAD API with curl to efficiently download large sets of data from the NOMAD repository. It covers downloading raw files and processed data at scale, including entire uploads, datasets, or selected query results. The guide introduces key API endpoints, distinctions between entries and uploads, and provides practical examples for compressing and streaming .zip archives directly via HTTP requests.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API"
+    ],
+    "keyword": [
+      "Download Data"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2024-03-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

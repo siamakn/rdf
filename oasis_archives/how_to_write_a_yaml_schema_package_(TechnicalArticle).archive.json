@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "How to write a YAML schema package (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write a YAML schema package (Technical Article)",
+    "title": "How to write a YAML schema package",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/basics.html",
+    "language": "en",
+    "description": "Learn how to create and use YAML-based schema packages in NOMAD to define custom data structures for structured materials data. This guide covers section and quantity definitions, units, references, polymorphism, HDF5 integration, and best practices for organizing and uploading schemas and data archives.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "ELN",
+      "Oasis Customization"
+    ],
+    "keyword": [
+      "Custom YAML Schema",
+      "Tabular Parser YAML",
+      "Base Section",
+      "Workflows"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-05-21",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

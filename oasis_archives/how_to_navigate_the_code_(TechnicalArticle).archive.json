@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to navigate the code (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to navigate the code (Technical Article)",
+    "title": "How to navigate the code",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/develop/code.html",
+    "language": "en",
+    "description": "A developer-oriented guide to understanding and navigating the NOMAD codebase. It explains the structure of the main NOMAD Git repository, including Python modules, frontend React components, and documentation layout. The guide highlights essential directories like nomad, tests, and gui, introduces key technologies used (e.g., FastAPI, Celery, Elasticsearch), and provides tips for exploring built-in plugins and related submodules.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "NOMAD Python Package"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-03-10",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

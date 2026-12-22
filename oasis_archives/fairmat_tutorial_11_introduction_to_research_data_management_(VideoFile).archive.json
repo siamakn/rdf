@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 11: Introduction to research data management (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 11: Introduction to research data management (Video File)",
+    "title": "FAIRmat Tutorial 11: Introduction to research data management",
+    "identifier": "https://www.youtube.com/watch?v=ZRTUiIm8VRs",
+    "language": "en",
+    "description": "Opening this 11th FAIRmat tutorial, Siamak Nakhaie will give an introduction to research data management (RDM).\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 11: Research data ma...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General RDM"
+    ],
+    "keyword": [
+      "General RDM",
+      "Introduction"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-11-30",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWdPumEXea7xNbx1I4FaPtW"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://www.fairmat-nfdi.eu/uploads/documents/Tutorial%20documents/Introduction_to_RDM_%20Final_for_Materials_20231030.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "entry_name": "cookiecutter-nomad-plugin (Undefined)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "cookiecutter-nomad-plugin (Undefined)",
+    "title": "cookiecutter-nomad-plugin",
+    "identifier": "https://github.com/FAIRmat-NFDI/cookiecutter-nomad-plugin",
+    "language": "en",
+    "description": "Minimal Cookiecutter template for authoring [nomad] plugins.",
+    "instructional_method": [
+      "Undefined"
+    ],
+    "educational_level": [
+      "Undefined"
+    ],
+    "learning_resource_type": [
+      "Undefined"
+    ],
+    "format": [
+      "Undefined"
+    ],
+    "license": [
+      "MIT License"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "NOMAD Contribution"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2025-04-17"
+  }
+}

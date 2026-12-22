@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD (FAIRmat) Tutorial - CECAM workshop 29.09.23 (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD (FAIRmat) Tutorial - CECAM workshop 29.09.23 (Technical Article)",
+    "title": "NOMAD (FAIRmat) Tutorial - CECAM workshop 29.09.23",
+    "identifier": "https://fairmat-nfdi.github.io/AreaC-Tutorial-CECAM-2023/",
+    "language": "en",
+    "description": "Area C - Tutorial for CECAM flagship workshop \"Fair and True Data Processing for Soft Matter Simulations\"",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Publish",
+      "Explore"
+    ],
+    "keyword": [
+      "Simulation",
+      "Molecular Dynamics"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2023-09-29",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaC-Tutorial-CECAM-2023"
+      }
+    ]
+  }
+}

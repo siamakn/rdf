@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 8: NOMAD usage (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 8: NOMAD usage (Video File)",
+    "title": "FAIRmat Tutorial 8: NOMAD usage",
+    "identifier": "https://www.youtube.com/watch?v=NHE8F7hLF6E",
+    "language": "en",
+    "description": "As part of the FAIRmat Tutorial series 8, Florian Dobener will introduce the usage of NOMAD in an interactive tutorial.\n\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 8: Using NOMAD as an...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "login",
+      "register",
+      "Introduction",
+      "Filter Menu",
+      "Upload Data",
+      "Built-in Schema",
+      "Manage Members"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2023-04-27",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWJHeIwvmnmy7frNyO6QDX4"
+      }
+    ]
+  }
+}

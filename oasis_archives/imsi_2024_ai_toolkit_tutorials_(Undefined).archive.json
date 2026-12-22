@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "IMSI 2024 - AI Toolkit tutorials (Undefined)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "IMSI 2024 - AI Toolkit tutorials (Undefined)",
+    "title": "IMSI 2024 - AI Toolkit tutorials",
+    "identifier": "https://fairmat-nfdi.github.io/imsi-workshop/",
+    "language": "en",
+    "description": "IMSI workshop",
+    "instructional_method": [
+      "Undefined"
+    ],
+    "educational_level": [
+      "Undefined"
+    ],
+    "learning_resource_type": [
+      "Undefined"
+    ],
+    "format": [
+      "Undefined"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "API",
+      "AI",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "AI Toolkit",
+      "Data processing"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2024-03-11",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/imsi-workshop"
+      }
+    ]
+  }
+}

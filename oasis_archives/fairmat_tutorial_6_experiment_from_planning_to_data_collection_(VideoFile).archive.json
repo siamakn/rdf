@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 6: Experiment from planning to data collection (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 6: Experiment from planning to data collection (Video File)",
+    "title": "FAIRmat Tutorial 6: Experiment from planning to data collection",
+    "identifier": "https://www.youtube.com/watch?v=sCVDsX2Jza4",
+    "language": "en",
+    "description": "In this presentation from the FAIRmat tutorial on experimental data management in NOMAD,  Michael Krieger, Johannes Lehmeyer and Alexander Fuchs demonstrate with a temperature dependent I-V measurement.\n\n    For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 6: Experimental data...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "NOMAD CAMELS",
+      "ELN"
+    ],
+    "keyword": [
+      "CAMELS"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2022-12-14",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDU3HeV6byx_kUlU6UXkfhil"
+      }
+    ]
+  }
+}
