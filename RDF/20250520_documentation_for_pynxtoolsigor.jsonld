@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "2c7d18b2-ea57-4da0-ad39-8618b50ce126",
+  "id": "http://example.org/base/2c7d18b2-ea57-4da0-ad39-8618b50ce126",
   "type": "schema:LearningResource",
   "dct:description": "pynxtools-igor is a free, and open-source data software for converting data stored with Wavemetrics Igor Pro into the NeXus format. It is implemented as a plugin for pynxtools and allows to read, translate, and standardize data from Igor Pro binary waves and packed experiment files. Depending on the domain of data, pynxtools allows to ensure compliance with various NeXus application definitions, e.g. NXmpes for angle-resolved photoemission spectroscopy (ARPES) experiments, or NXxrd for x-ray diffraction experiments.\n\npynxtools-igor is developed both as a standalone reader and as a tool within NOMAD, which is the open-source data management platform for materials science we are developing within FAIRmat.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "9b1ae6eb-bc02-486b-8fdd-727f571baba8",
+  "id": "http://example.org/base/9b1ae6eb-bc02-486b-8fdd-727f571baba8",
   "type": "schema:LearningResource",
   "dct:description": "Christoph Koch demonstrates the use of the electronic lab notebook eLabFTW in the context of electron microscopy for materials science.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 2:    • FAIRmat Tutorials 2: Electronic Lab N...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

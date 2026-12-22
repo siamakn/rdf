@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to install nomad-lab (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to install nomad-lab (Technical Article)",
+    "title": "How to install nomad-lab",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/programmatic/pythonlib.html",
+    "language": "en",
+    "description": "This page explains how to install the nomad-lab Python package, which provides access to NOMADs core functionality  including data parsing, normalization, and querying the NOMAD Archive  from a local Python environment. It offers installation options for stable PyPI releases, development versions via GitLab, and specific older versions. It also explains how to install optional dependencies tailored for parsing, infrastructure setup, and development.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Install NOMAD",
+      "NOMAD Python Package"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-11",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

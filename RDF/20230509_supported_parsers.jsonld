@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c3cd462c-6a84-43ef-9987-23881d643ede",
+  "id": "http://example.org/base/c3cd462c-6a84-43ef-9987-23881d643ede",
   "type": "schema:LearningResource",
   "dct:description": "This section provides an up-to-date list of all file parsers integrated into the NOMAD infrastructure. Each parser is tailored to specific simulation or measurement codes and is capable of extracting structured data and metadata from raw output files. The table outlines the supported file formats, corresponding parser names, and their associated domains in materials science. These parsers enable automatic data extraction, normalization, and indexing within the NOMAD repository.",
   "instructionalMethod": [

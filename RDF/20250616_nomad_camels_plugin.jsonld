@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f76fab63-9c99-419b-9f8b-275b00204316",
+  "id": "http://example.org/base/f76fab63-9c99-419b-9f8b-275b00204316",
   "type": "schema:LearningResource",
   "dct:description": "Plugin for HDF5 (.nxs) files coming from NOMAD CAMELS.. This plugin provides NOMAD schemas, parsers and a search app for data coming from NOMAD CAMELS. It allows you to automatically read and process your CAMELS measurement files in NOMAD and gives an easy-to-use search app to filter and search through all your measurements.",
   "instructionalMethod": [

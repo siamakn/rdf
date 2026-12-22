@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "b7dc2646-7674-46b7-ad35-3deeddafc9ed",
+  "id": "http://example.org/base/b7dc2646-7674-46b7-ad35-3deeddafc9ed",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to develop a custom normalizer in NOMAD using the plugin system. Normalizers enrich parsed data by adding or modifying content within the archive, such as computing additional properties or standardizing values. The document covers how to define a NormalizerEntryPoint, implement a Normalizer class (or SystemBasedNormalizer for system-specific logic), register the normalizer in the plugin configuration, control execution order via levels, and run the normalizer via the CLI or within Python scripts.",
   "instructionalMethod": [

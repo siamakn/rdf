@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c0a7d252-95ba-4c60-84be-8e191c0c8d40",
+  "id": "http://example.org/base/c0a7d252-95ba-4c60-84be-8e191c0c8d40",
   "type": "schema:LearningResource",
   "dct:description": "Welcome to the NOMAD documentation for Computational Materials Scientists, where you can find information about how to benefit from using NOMAD to upload and publish data, find and download data, perform complex queries and apply Data Science techniques, as well as develop the current infrastructure for parsers, normalizers, filters and searches, and visualizations. Each main section on the left is self-contained, so that it can independently be browsed through to learn one of the aforementioned aspects. \n\nRepository containing the Area C specific documentation for using NOMAD for computational data.\n\nWe organized the information in correlated sections:\n\n    Uploading and publishing your data in NOMAD.\n    Custom schemas for new features.\n    Writing a parser plugin.\n    Normalizing the parsed metadata.\n    Querying and performing Data Science with NOMAD.\n    Visualizing properties in the entry page.\n    Defining filters for searches.\n    Current features.\n",
   "instructionalMethod": [

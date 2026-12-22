@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "521eb78e-2113-42bb-aed1-683e0c8c4a1d",
+  "id": "http://example.org/base/521eb78e-2113-42bb-aed1-683e0c8c4a1d",
   "type": "schema:LearningResource",
   "dct:description": "This page describes how NOMAD processes raw files into structured, schema-based data entries through a series of steps including matching, parsing, normalization, and data persistence. It explains the processing lifecycle, triggering mechanisms, plugin customization, and various scenarios (e.g., one file to multiple entries, or file-based ELN automation). Users and developers will gain a clear understanding of how processing works in NOMAD, how to extend it using plugins and schema normalizers, and how to manage workflows for computational and experimental data.",
   "instructionalMethod": [

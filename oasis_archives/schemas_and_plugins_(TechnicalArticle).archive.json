@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Schemas and plugins (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Schemas and plugins (Technical Article)",
+    "title": "Schemas and plugins",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/custom.html",
+    "language": "en",
+    "description": "This tutorial page introduces the creation and usage of custom schemas in NOMAD using YAML. It explains how to define data structures, annotate them for use in NOMADs ELN, and parse tabular data from Excel or CSV files into structured entries. Examples demonstrate both single-entry and multi-entry parsing modes, enabling flexible representation of experimental or inventory data. The documentation also describes how to implement custom normalizers using Python to enrich and process uploaded data during normalization.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Publish",
+      "ELN"
+    ],
+    "keyword": [
+      "Custom YAML Schema",
+      "Tabular Parser YAML"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-05-23",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

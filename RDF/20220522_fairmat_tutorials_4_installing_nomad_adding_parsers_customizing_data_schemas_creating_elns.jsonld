@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "bbead6cb-5035-4261-9652-10ccb4df941e",
+  "id": "http://example.org/base/bbead6cb-5035-4261-9652-10ccb4df941e",
   "type": "schema:LearningResource",
   "dct:description": "In this FAIRmat tutorial Markus Scheidgen demonstrates:  Installing NOMAD, adding parsers, customizing data schemas, creating ELNs\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 4:    • FAIRmat Tutorials 4: NOMAD Oasis and ...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

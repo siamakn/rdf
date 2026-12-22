@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "14571325-1760-4e1c-8e9a-ae79e825c422",
+  "id": "http://example.org/base/14571325-1760-4e1c-8e9a-ae79e825c422",
   "type": "schema:LearningResource",
   "dct:description": "This how-to guide explains how to use the NOMAD API with curl to efficiently download large sets of data from the NOMAD repository. It covers downloading raw files and processed data at scale, including entire uploads, datasets, or selected query results. The guide introduces key API endpoints, distinctions between entries and uploads, and provides practical examples for compressing and streaming .zip archives directly via HTTP requests.",
   "instructionalMethod": [

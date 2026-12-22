@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "e18edf9a-6882-4c2d-9af3-8163d486051d",
+  "id": "http://example.org/base/e18edf9a-6882-4c2d-9af3-8163d486051d",
   "type": "schema:LearningResource",
   "dct:description": "Welcome to the official documentation for the NOMAD Material Processing Plugin! This plugin provides NOMAD schemas, readers, and parsers for data of materials science synthesis processes in alignment with the FAIR (Findable, Accessible, Interoperable, and Reusable) principles. It serves as a community or standard plugin, offering commonly used schemas and classes/sections for material processing data that can be shared across a community.",
   "instructionalMethod": [

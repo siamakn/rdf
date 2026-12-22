@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "73bbccf0-abbe-43fc-8b2e-30c9da008900",
+  "id": "http://example.org/base/73bbccf0-abbe-43fc-8b2e-30c9da008900",
   "type": "schema:LearningResource",
   "dct:description": "A curated list of resources for data models and ontologies related to materials science and materials properties.",
   "instructionalMethod": [

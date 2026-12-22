@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "85144eed-8448-4653-800f-9b6befbcd616",
+  "id": "http://example.org/base/85144eed-8448-4653-800f-9b6befbcd616",
   "type": "schema:LearningResource",
   "dct:description": "This guide provides a comprehensive overview of how to configure and deploy a NOMAD Oasis, a standalone installation of the NOMAD software for managing and sharing materials science data. It explains how to set up an Oasis using the official distribution template, configure core services via Docker Compose, integrate user management with Keycloak, and register the Oasis with FAIRmat. Additional topics include plugin integration, local and centralized authentication, logging, privacy options, and troubleshooting common deployment issues.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "53769c5f-3071-4442-9c3f-4801aa1679e2",
+  "id": "http://example.org/base/53769c5f-3071-4442-9c3f-4801aa1679e2",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial aims to introduce participants to the new plugin mechanism in NOMAD and teach them how to develop and integrate their own Python schemas and parsers to a NOMAD Oasis. Plugins enable you to alter how NOMAD processes data and therefore allow for more powerful customisations than the custom schemas presented in past tutorials. Participants will learn how to enable the conversion of new materials science data formats into NOMAD's standardised and machine-readable format. NOMAD plugins can be contributed to the community to further promote reproducibility and transparency in materials science.",
   "instructionalMethod": [

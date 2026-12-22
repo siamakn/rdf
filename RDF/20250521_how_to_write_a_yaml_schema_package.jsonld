@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "09783f45-124a-42f9-aee4-b863c6d63c01",
+  "id": "http://example.org/base/09783f45-124a-42f9-aee4-b863c6d63c01",
   "type": "schema:LearningResource",
   "dct:description": "Learn how to create and use YAML-based schema packages in NOMAD to define custom data structures for structured materials data. This guide covers section and quantity definitions, units, references, polymorphism, HDF5 integration, and best practices for organizing and uploading schemas and data archives.",
   "instructionalMethod": [

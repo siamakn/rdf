@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "How to use HDF5 to handle large quantities (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to use HDF5 to handle large quantities (Technical Article)",
+    "title": "How to use HDF5 to handle large quantities",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/hdf5.html",
+    "language": "en",
+    "description": "This guide explains how to manage large numerical datasets in NOMAD using HDF5-based quantity types. It introduces HDF5Reference and HDF5Dataset for referencing and embedding large arrays in external or internal HDF5 files, describes serialization behaviors, and demonstrates how to visualize HDF5-stored data using H5Web. The document also outlines how to annotate schemas to enable composite plots and previews in the NOMAD user interface.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Publish",
+      "Explore",
+      "Analyze"
+    ],
+    "keyword": [
+      "HDF5",
+      "H5WEB",
+      "Large Files"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-02-12",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

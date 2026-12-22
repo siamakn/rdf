@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "9980e873-6151-430a-9a04-1191e82157b7",
+  "id": "http://example.org/base/9980e873-6151-430a-9a04-1191e82157b7",
   "type": "schema:LearningResource",
   "dct:description": "This repository contains documentation describing how to adapt the H5MD schema for storing molecular dynamics data into a format suitable for upload to NOMAD. ",
   "instructionalMethod": [

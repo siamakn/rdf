@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "7febc094-ae5f-4ba2-aa33-0ad6a25c9da1",
+  "id": "http://example.org/base/7febc094-ae5f-4ba2-aa33-0ad6a25c9da1",
   "type": "schema:LearningResource",
   "dct:description": "This reference page describes how to extend NOMAD functionality using Python-based plugins. Plugins can be integrated at runtime without modifying the NOMAD source code or building custom Docker images. This enables flexible customization of NOMAD installations, including Oasis deployments, by selectively activating or deactivating plugins. The section includes a reference to plugin entry point models, covering APIs, apps, normalizers, parsers, schemas, and more, along with a list of default plugins.",
   "instructionalMethod": [

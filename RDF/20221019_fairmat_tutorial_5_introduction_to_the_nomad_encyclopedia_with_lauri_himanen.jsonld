@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c57c3067-3163-4ed3-8f1c-2500063d85d6",
+  "id": "http://example.org/base/c57c3067-3163-4ed3-8f1c-2500063d85d6",
   "type": "schema:LearningResource",
   "dct:description": "In this FAIRmat tutorial Lauri Himanen introduces the complementary materials-oriented view to the data provided by the NOMAD Materials Encyclopedia. \n\n    For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch Christoph T. Koch's overview talk \"The potential of digital encyclopedias in materials science\" here: \n    Watch our tutorial on publishing and exploring data with NOMAD here:     • FAIRmat tutorials 1: Publishing and E...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

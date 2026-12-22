@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "8edfd16f-ec7c-42d2-9bea-c158330578cb",
+  "id": "http://example.org/base/8edfd16f-ec7c-42d2-9bea-c158330578cb",
   "type": "schema:LearningResource",
   "dct:description": "Area C - Tutorial for CECAM flagship workshop \"Fair and True Data Processing for Soft Matter Simulations\"",
   "instructionalMethod": [

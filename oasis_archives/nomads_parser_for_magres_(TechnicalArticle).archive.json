@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD’s parser for magres (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD’s parser for magres (Technical Article)",
+    "title": "NOMAD’s parser for magres",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-parser-magres/",
+    "language": "en",
+    "description": "This is a parser plugin for the magres file format developed in the CCP-NC for Nuclear Magnetic Resonance (NMR) data.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NOMAD Plugins",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "magres file format",
+      "NMR"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-12",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-parser-magres"
+      }
+    ]
+  }
+}

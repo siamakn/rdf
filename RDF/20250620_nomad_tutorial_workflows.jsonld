@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "e46bff16-2e3f-4447-b52a-4cc063e10405",
+  "id": "http://example.org/base/e46bff16-2e3f-4447-b52a-4cc063e10405",
   "type": "schema:LearningResource",
   "dct:description": "A tutorial demonstrating workflow and project management in NOMAD\n\n    ℹ️ Note This tutorial was originally presented at the DPG Spring Meeting 2025. The original version can be found at Fairmat Tutorial DPG 2025. This version remains nearly identical, with some minor out-of-date information removed. References to the DPG remain within the tutorial project descriptions.\n",
   "instructionalMethod": [

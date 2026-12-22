@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "nomad-utility-workflows plugin (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "nomad-utility-workflows plugin (Technical Article)",
+    "title": "nomad-utility-workflows plugin",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-utility-workflows/index.html",
+    "language": "en",
+    "description": "NOMAD's API and workflow functionalities provide users with a route to FAIR data management of complex and highthroughput processes. However, learning how to fully utilize these capabilities can be time consuming, or even intimidating depending on your programming background. This utility module aims to lower the barrier to using these tools, currently with 2 distinct sets of tools: 1. python API wrappers, and 2. automated workflow yaml generation for building custom workflows.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Reference"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "API",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Workflows"
+    ],
+    "date_created": "2025-06-20",
+    "date_modified": "2025-06-20",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-utility-workflows"
+      }
+    ]
+  }
+}

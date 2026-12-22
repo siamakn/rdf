@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "bc3b196b-1911-4c8b-bd61-8a670b14fb27",
+  "id": "http://example.org/base/bc3b196b-1911-4c8b-bd61-8a670b14fb27",
   "type": "schema:LearningResource",
   "dct:description": "\n\nThe FAIRmat consortium aims to extend the current NOMAD Lab (meta)data structure to a large variety of materials-science data. Given our strong foundation in computational data, especially DFT, we are now extending our scope. In this tutorial, we will explain the (meta)data structure for ab initio calculations, with an emphasis on precision and on going beyond the accuracy limits of DFT.\n\n\nThis tutorial is suitable for new and experienced researchers who want to learn about the latest features in treating DFT and beyond DFT methodologies. We will give a brief introduction to the NOMAD Lab and the FAIRmat consortium, followed by a guided tutorial where we will:\n\n    Show you how you can upload, publish, and explore ab initio computational data.\n    Show you how to define your own complex workflows, linking between DFT and beyond DFT calculations.\n    Give you examples of the post-processing capabilities of the NOMAD Lab.\n\nFor further information, visit the FAIRmat website: https://www.fairmat-nfdi.eu/events/fairmat-tutorial-10/tutorial-10-home",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "596613b7-5fc4-493c-8f68-55207ed0d39f",
+  "id": "http://example.org/base/596613b7-5fc4-493c-8f68-55207ed0d39f",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to update the software version of a NOMAD Oasis installation. It covers NOMADs versioning strategy (semantic versioning), and describes the relationship between software, configuration, and data versions. The document also includes step-by-step migration instructions for updating to newer NOMAD releases (e.g. 1.2.0, 1.2.2), including changes to plugins, archive formats, workflows, and JupyterHub. Guidance is also provided for safely upgrading from legacy versions (e.g. 0.8.x to 1.x) while preserving existing data.",
   "instructionalMethod": [

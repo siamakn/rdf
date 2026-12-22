@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "97ae09b7-ea1e-4cfb-ab40-d66b4c9bb747",
+  "id": "http://example.org/base/97ae09b7-ea1e-4cfb-ab40-d66b4c9bb747",
   "type": "schema:LearningResource",
   "dct:description": "In this guided Tutorial, Joseph Rudzinski talks about extracting data from the archive and trajectory analysis.\n\n-For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\n    Watch the rest of this tutorial here at    • FAIRmat Tutorial 7: Molecular Dynamic...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

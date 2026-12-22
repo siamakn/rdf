@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "50f5b135-ded1-4799-a77c-a265d0c71a02",
+  "id": "http://example.org/base/50f5b135-ded1-4799-a77c-a265d0c71a02",
   "type": "schema:LearningResource",
   "dct:description": "FAIRmat Tutorial DPG 2025: How to Use NOMAD's Workflow Utilities to Improve Data Management and Facilitate Discovery in Materials Science\nDescription:\n\n    ℹ️ Note This tutorial is archived. See NOMAD Tutorial Workflow for updated versions.\n",
   "instructionalMethod": [

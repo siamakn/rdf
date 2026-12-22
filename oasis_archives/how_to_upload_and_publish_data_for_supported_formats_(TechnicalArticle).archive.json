@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "How to upload and publish data for supported formats (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to upload and publish data for supported formats (Technical Article)",
+    "title": "How to upload and publish data for supported formats",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/manage/upload.html",
+    "language": "en",
+    "description": "This guide explains how to upload and publish data to the NOMAD Repository using supported file formats. It covers file preparation, upload methods, processing, metadata annotation, access control, and DOI assignment. The guide also includes strategies for handling large datasets, automation via API, and special considerations for sensitive data like VASP POTCAR files. Ideal for users looking to contribute FAIR data efficiently and reproducibly.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Publish"
+    ],
+    "keyword": [
+      "Upload Data",
+      "Get DOI",
+      "Supported Files",
+      "Manage Members"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2024-12-16",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs"
+      }
+    ]
+  }
+}

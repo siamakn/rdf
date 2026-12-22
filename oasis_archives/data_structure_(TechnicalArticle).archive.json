@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "Data structure (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Data structure (Technical Article)",
+    "title": "Data structure",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/data.html",
+    "language": "en",
+    "description": "This page explains how NOMAD represents and organizes structured data using its custom schema language, the NOMAD Metainfo. It introduces key concepts such as sections, quantities, base and specific schemas, and the EntryArchive structure. Users will learn how data in NOMAD is modeled, validated, and made machine-interpretable for FAIR compliance, interoperability, and advanced data analysis. The guide also covers the use of archive files, schema contribution mechanisms, and how structured metadata enables powerful search, visualization, and automation tools.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction",
+      "Built-in Schema",
+      "Base Section",
+      "NOMAD Metainfo",
+      "Data Modeling"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2024-06-26",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

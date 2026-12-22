@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "4943e2ef-fdb7-49c8-9873-269bcdfaf40b",
+  "id": "http://example.org/base/4943e2ef-fdb7-49c8-9873-269bcdfaf40b",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to access NOMAD's RESTful APIs for querying, retrieving, and interacting with structured data. It covers methods using web browsers, curl, Pythons requests library, and the NOMAD Python package. It also explains search queries, pagination, authentication (including token handling), and retrieving raw or processed archive data. Advanced usage includes working with entry metadata, archive sections, and creating user groups via API. The guide is designed to help both beginners and experienced developers efficiently interface with NOMAD programmatically.",
   "instructionalMethod": [

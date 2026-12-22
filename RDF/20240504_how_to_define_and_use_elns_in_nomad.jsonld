@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "054d52c8-d526-4f21-96f3-3223f2d3338c",
+  "id": "http://example.org/base/054d52c8-d526-4f21-96f3-3223f2d3338c",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to create Electronic Lab Notebooks (ELNs) within the NOMAD platform by using annotated YAML schemas. It covers how to structure data entries, apply ELN-specific annotations, and enable GUI-based editing for scientific data. The documentation also includes examples, labeling conventions, and references to annotation types used to customize the user interface.",
   "instructionalMethod": [

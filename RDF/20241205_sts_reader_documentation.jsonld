@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "e194855e-0782-43ea-b84d-31ba508de69a",
+  "id": "http://example.org/base/e194855e-0782-43ea-b84d-31ba508de69a",
   "type": "schema:LearningResource",
   "dct:description": "Note: Even though the reader name is STS reader, it also supports data from STM experiments. This is the first version of the reader according to the NeXus application definition NXsts (GitHub page) which is a generic template of concept definitions for STS and STM experiments. Later on, application definitions and readers specific to STM, STS, and AFM will be available. To stay up-to-date, keep visiting this page from time to time. From now onwards, when we mention STS, we are referring to both STM and STS techniques.",
   "instructionalMethod": [

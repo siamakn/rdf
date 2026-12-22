@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "a729f0c1-d830-4195-8b1e-3815cc03b6d7",
+  "id": "http://example.org/base/a729f0c1-d830-4195-8b1e-3815cc03b6d7",
   "type": "schema:LearningResource",
   "dct:description": "In this tutorial, Alvin Noe Ladines demonstrates NOMAD parsers for community data formats.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 9: Plugins: Python s...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

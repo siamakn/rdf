@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "From files to data (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "From files to data (Technical Article)",
+    "title": "From files to data",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/basics.html",
+    "language": "en",
+    "description": "This documentation introduces NOMADs bottom-up approach to FAIR data management. It explains how raw files are uploaded, organized, and automatically processed into machine-actionable data entries through parsing, normalization, and indexing. The roles of mainfiles, entries, datasets, and schema-based customization are clarified, including the function of ELNs and custom archive files. It also outlines how NOMAD supports heterogeneous data formats and provides structured access to processed data via search interfaces and APIs.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Data processing",
+      "Introduction",
+      "Upload Data"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2023-07-03",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

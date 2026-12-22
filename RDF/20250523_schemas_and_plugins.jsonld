@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "35adcc66-2dd5-40bb-a501-464391dee9cf",
+  "id": "http://example.org/base/35adcc66-2dd5-40bb-a501-464391dee9cf",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial page introduces the creation and usage of custom schemas in NOMAD using YAML. It explains how to define data structures, annotate them for use in NOMADs ELN, and parse tabular data from Excel or CSV files into structured entries. Examples demonstrate both single-entry and multi-entry parsing modes, enabling flexible representation of experimental or inventory data. The documentation also describes how to implement custom normalizers using Python to enrich and process uploaded data during normalization.",
   "instructionalMethod": [

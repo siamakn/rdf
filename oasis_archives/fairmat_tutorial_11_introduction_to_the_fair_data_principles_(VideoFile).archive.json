@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 11: Introduction to the FAIR data principles (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 11: Introduction to the FAIR data principles (Video File)",
+    "title": "FAIRmat Tutorial 11: Introduction to the FAIR data principles",
+    "identifier": "https://www.youtube.com/watch?v=s6vk0TL_zSw",
+    "language": "en",
+    "description": "In this tutorial, Ahmed Mansour will introduce the FAIR data principles in the context of research data management.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 11: Research data ma...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General RDM"
+    ],
+    "keyword": [
+      "FAIR principles",
+      "General RDM"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2023-11-30",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWdPumEXea7xNbx1I4FaPtW"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://www.fairmat-nfdi.eu/uploads/documents/Tutorial%20documents/Introduction%20to%20the%20FAIR%20principles%20and%20their%20implimentation%20in%20RDM%20-%20Final%20for%20Materials.pdf"
+      }
+    ]
+  }
+}

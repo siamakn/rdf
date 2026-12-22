@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "da0e56bc-d247-40d3-ad0c-41fe2fbf2743",
+  "id": "http://example.org/base/da0e56bc-d247-40d3-ad0c-41fe2fbf2743",
   "type": "schema:LearningResource",
   "dct:description": "A developer-oriented guide to understanding and navigating the NOMAD codebase. It explains the structure of the main NOMAD Git repository, including Python modules, frontend React components, and documentation layout. The guide highlights essential directories like nomad, tests, and gui, introduces key technologies used (e.g., FastAPI, Celery, Elasticsearch), and provides tips for exploring built-in plugins and related submodules.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "4cf8c549-ab68-442b-9900-f9d32e368313",
+  "id": "http://example.org/base/4cf8c549-ab68-442b-9900-f9d32e368313",
   "type": "schema:LearningResource",
   "dct:description": "Dr. John Henry J. Scott gives an introduction into the role of electronic lab notebooks (ELNs) in data-centric materials science.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 2:    • FAIRmat Tutorials 2: Electronic Lab N...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "cdfcf2de-0045-45d7-94e4-67f6df17f665",
+  "id": "http://example.org/base/cdfcf2de-0045-45d7-94e4-67f6df17f665",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to use the ArchiveQuery class from the nomad-lab Python package to access processed data (archive data) from the NOMAD repository. It details both synchronous and asynchronous usage, including query construction, fetching and downloading entry data, converting results into pandas DataFrames, and working with nested structured data. It also covers query parameters, pagination, authentication, and advanced usage such as filtering and looping through large datasets.",
   "instructionalMethod": [

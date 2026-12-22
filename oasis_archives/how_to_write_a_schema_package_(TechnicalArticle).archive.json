@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to write a schema package (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write a schema package (Technical Article)",
+    "title": "How to write a schema package",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/schema_packages.html",
+    "language": "en",
+    "description": "This guide provides comprehensive instructions on creating schema packages in NOMAD using the plugin system. It covers defining custom metainfo schemas in Python, registering them through plugin entry points, and using schema packages to structure and validate scientific data. Youll learn how to organize quantities and sections, extend existing NOMAD schemas, implement normalization logic, version schemas safely, and even migrate old data. This is essential for developers and Oasis administrators aiming to define domain-specific models, support ELN usage, or enhance parsing workflows with structured metadata.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Write Schema Package",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-05-31",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

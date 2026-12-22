@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Tutorials (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Tutorials (Technical Article)",
+    "title": "NOMAD Tutorials",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/overview.html",
+    "language": "en",
+    "description": "This section provides a structured set of interactive tutorials designed to help users effectively engage with the NOMAD platform. Covering both Central NOMAD and NOMAD Oasis, the tutorials walk users through essential tasks like uploading data, creating user accounts, and performing basic customizations. Each tutorial includes practical tasks, examples, and explanations to support learning through real-world scenarios. The section also outlines access options, required skill levels, and links to additional documentation for deeper exploration.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction",
+      "register",
+      "login"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

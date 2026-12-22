@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "38030153-c87a-47e7-94f1-2293a79e7378",
+  "id": "http://example.org/base/38030153-c87a-47e7-94f1-2293a79e7378",
   "type": "schema:LearningResource",
   "dct:description": "Within FAIRmat, we are extending the NeXus data format standard to support the FAIR data principles for experimental data in materials science (covering solid-state physics and the chemical physics of solids, as well as materials engineering). This is the documentation for both our contribution to the NeXus standard and for our tools for data conversion and verification.",
   "instructionalMethod": [

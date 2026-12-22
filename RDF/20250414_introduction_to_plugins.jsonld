@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "6ffd189a-dc10-4437-8ede-692d0a2a8bb7",
+  "id": "http://example.org/base/6ffd189a-dc10-4437-8ede-692d0a2a8bb7",
   "type": "schema:LearningResource",
   "dct:description": "This guide introduces the plugin system of NOMAD, which allows administrators and developers to customize NOMAD installations by adding functionality through Python packages. It explains the anatomy of a plugin, including entry points for parsers, apps, normalizers, APIs, and schema packages. The guide provides recommendations for naming conventions, testing with pytest, formatting with ruff, and documenting with mkdocs. It also outlines how to publish plugins via GitHub or PyPI and how to control plugin activation through the nomad.yaml configuration file.",
   "instructionalMethod": [

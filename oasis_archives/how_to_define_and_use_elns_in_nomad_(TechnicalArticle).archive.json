@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to define and use ELNs in NOMAD (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to define and use ELNs in NOMAD (Technical Article)",
+    "title": "How to define and use ELNs in NOMAD",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/elns.html",
+    "language": "en",
+    "description": "This guide explains how to create Electronic Lab Notebooks (ELNs) within the NOMAD platform by using annotated YAML schemas. It covers how to structure data entries, apply ELN-specific annotations, and enable GUI-based editing for scientific data. The documentation also includes examples, labeling conventions, and references to annotation types used to customize the user interface.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "ELN"
+    ],
+    "keyword": [
+      "Custom YAML Schema",
+      "Annotations"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-05-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

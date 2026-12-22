@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "5acd1ac2-ba23-4eb5-9e0d-b94982da7432",
+  "id": "http://example.org/base/5acd1ac2-ba23-4eb5-9e0d-b94982da7432",
   "type": "schema:LearningResource",
   "dct:description": "Opening the 13th FAIRmat Tutorial, Sebastian Brückner gives a general overview of the tutorial and the FAIRmat project.\n\nGitHub Repository: https://github.com/FAIRmat-NFDI/AreaA-Examples/tree/main/tutorial13\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 13: NOMAD for Experi...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00 Introduction\n01:00 Who are we?\n03:14 NOMAD Oasis features\n07:50 RDM Infrastructure: Roles & Responsibilities\n09:04 Data Stewardship & FAIRmat\n11:05 Resources",
   "instructionalMethod": [

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to write a normalizer (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write a normalizer (Technical Article)",
+    "title": "How to write a normalizer",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/normalizers.html",
+    "language": "en",
+    "description": "This guide explains how to develop a custom normalizer in NOMAD using the plugin system. Normalizers enrich parsed data by adding or modifying content within the archive, such as computing additional properties or standardizing values. The document covers how to define a NormalizerEntryPoint, implement a Normalizer class (or SystemBasedNormalizer for system-specific logic), register the normalizer in the plugin configuration, control execution order via levels, and run the normalizer via the CLI or within Python scripts.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Write Normalizer"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-03-21",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

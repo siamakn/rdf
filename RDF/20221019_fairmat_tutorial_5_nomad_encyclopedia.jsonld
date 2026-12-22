@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "6d7088e0-c76f-4721-9d53-d256591ea7ed",
+  "id": "http://example.org/base/6d7088e0-c76f-4721-9d53-d256591ea7ed",
   "type": "schema:LearningResource",
   "dct:description": "The NOMAD Encyclopedia is a web-based public infrastructure that provides this materials-oriented view on the NOMAD Repository & Archive. In this tutorial we will discuss how to navigate the materials space using the Encyclopedia GUI as well as the more advanced tasks which are possible using the Encyclopedia API.",
   "instructionalMethod": [

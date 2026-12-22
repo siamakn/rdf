@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f66de089-f3a7-48db-b346-b5d7cf1a95bd",
+  "id": "http://example.org/base/f66de089-f3a7-48db-b346-b5d7cf1a95bd",
   "type": "schema:LearningResource",
   "dct:description": "This video tutorial introduces the basics of using the NOMAD API. It demonstrates how to make simple data requests and interact with the platform programmatically. While the video reflects an earlier version of the NOMAD interface, all functionalities shown remain valid. A link to the NOMAD test installation is provided for practice and experimentation.",
   "instructionalMethod": [

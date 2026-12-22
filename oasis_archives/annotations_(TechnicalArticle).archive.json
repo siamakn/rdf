@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "Annotations (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Annotations (Technical Article)",
+    "title": "Annotations",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/annotations.html",
+    "language": "en",
+    "description": "This reference page describes how annotations enhance schema definitions in NOMAD by providing metadata that guides visualization, data entry, search behavior, and more. It covers annotation structures for ELNs, browser views, display options, and plotting using Plotly. Special annotations like label_quantity and tabular are explained for organizing tabular data and customizing data entry forms. Advanced features include plot configuration via Python or YAML, and visualization of HDF5 datasets with H5Web. The page includes usage examples and reference models to help users apply annotations effectively in their custom schemas or plugins.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD",
+      "NOMAD Plugins",
+      "Oasis Customization",
+      "ELN"
+    ],
+    "keyword": [
+      "Plotly",
+      "PlotSection",
+      "Annotations",
+      "Custom YAML Schema",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-04-29",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

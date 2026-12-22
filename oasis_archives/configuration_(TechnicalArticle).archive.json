@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "Configuration (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Configuration (Technical Article)",
+    "title": "Configuration",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/config.html",
+    "language": "en",
+    "description": "This references page explains how to configure NOMAD services using environment variables and YAML files. It covers the configuration hierarchy, how to set and override values, and how to customize the user interface layout with structured settings. Examples demonstrate how to include, exclude, or modify UI elements using minimal changes. A detailed reference of all configurable components, including services, databases, processing, and UI behavior, is provided to support deployment and tailoring of NOMAD instances for different use cases.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Oasis Configuration"
+    ],
+    "keyword": [
+      "Keycloak",
+      "Configure Oasis",
+      "MongoDB",
+      "Elasticsearch",
+      "Docker Compose"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-05-03",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

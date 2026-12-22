@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "Tutorial 15 Part 2 - NeXus data modeling (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Tutorial 15 Part 2 - NeXus data modeling (Video File)",
+    "title": "Tutorial 15 Part 2 - NeXus data modeling",
+    "identifier": "https://www.youtube.com/watch?v=88Q_gBSvA4w",
+    "language": "en",
+    "description": "In this second part, Sandor Brockhauser talks about data modeling with NeXus.\n\nYou can find the slides used under this link: https://box.hu-berlin.de/d/2f8ee9e64e...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 15: Use of pynxtools...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since this video was recorded \n\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\nChapters:\n0:00 NeXus and Data modeling\n5:55 Data modeling in NOMAD\n8:38 NeXus Standard\n14:46 NeXus Ontology\n20:48 Summary",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "NeXus"
+    ],
+    "keyword": [
+      "NeXus data modeling",
+      "NeXus Ontology"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2024-11-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWascr_J2W54SmNE6wrLxR5"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://box.hu-berlin.de/d/2f8ee9e64edf4d8a90d3/files/?p=%2FSandor%20Blockhauser%20NeXus%20data%20modelling.pdf"
+      }
+    ]
+  }
+}

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f720df93-8b13-4991-8ebf-1f5cf94d0625",
+  "id": "http://example.org/base/f720df93-8b13-4991-8ebf-1f5cf94d0625",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to create and manage entries using NOMAD�s Electronic Lab Notebooks (ELNs). It covers manual ELN entry creation, defining custom ELN schemas, and importing data from external ELN providers such as elabFTW, Labfolder, Chemotion, and OpenBIS. Users learn how to enhance data with structured metadata and benefit from NOMAD�s schema-based interoperability. Integration workflows are outlined for each third-party ELN, including authentication, upload steps, and metadata mapping. Some features are under development and subject to future updates.",
   "instructionalMethod": [

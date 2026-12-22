@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "How to explore data (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to explore data (Technical Article)",
+    "title": "How to explore data",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/manage/explore.html",
+    "language": "en",
+    "description": "",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Explore"
+    ],
+    "keyword": [
+      "Filter Menu",
+      "Widgets",
+      "Dashboard"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2023-12-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "0153f810-9adf-4d95-a6c9-013e05e2ab2a",
+  "id": "http://example.org/base/0153f810-9adf-4d95-a6c9-013e05e2ab2a",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to use and extend NOMADs base sections to create custom schemas for scientific data modeling. Built on an entity-activity framework, base sections such as Entity, Activity, Process, Measurement, and System provide reusable structure and semantics. The documentation details their inheritance, composition, and UML-based relationships, offering practical guidance for implementing lab instruments, materials, experiments, and processes. It also introduces the ReadableIdentifiers section for generating human-readable lab IDs and the nomad-material-processing plugin for specialized use cases.",
   "instructionalMethod": [

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Supported parsers (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Supported parsers (Technical Article)",
+    "title": "Supported parsers",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/parsers.html",
+    "language": "en",
+    "description": "This section provides an up-to-date list of all file parsers integrated into the NOMAD infrastructure. Each parser is tailored to specific simulation or measurement codes and is capable of extracting structured data and metadata from raw output files. The table outlines the supported file formats, corresponding parser names, and their associated domains in materials science. These parsers enable automatic data extraction, normalization, and indexing within the NOMAD repository.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Supported Files",
+      "Parsers"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2023-05-09",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

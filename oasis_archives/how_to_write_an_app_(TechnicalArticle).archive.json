@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to write an app (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write an app (Technical Article)",
+    "title": "How to write an app",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/apps.html",
+    "language": "en",
+    "description": "This guide explains how to develop a custom app in NOMAD using the plugin system. Apps enable domain-specific user interfaces in the NOMAD GUI by defining tailored search filters, result displays, and dashboards. Youll learn how to define an AppEntryPoint, configure the app layout using the App class, include schema-defined quantities, create dashboards and menus, and filter displayed entries. This customization is essential for highlighting domain-relevant data and making the NOMAD GUI intuitive for specific communities or workflows.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Write App",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-03-21",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "cf2fdcba-8f40-454e-9ab0-7b4a7ece4e8b",
+  "id": "http://example.org/base/cf2fdcba-8f40-454e-9ab0-7b4a7ece4e8b",
   "type": "schema:LearningResource",
   "dct:description": "In this tutorial, we focus on how to get started with NOMAD Oasis and adapt it to your research. One the first day, two talks will introduce you the general FAIRmat strategy and its \"bottom-up\" approach to manage heterogenous but FAIR data. On the second day, we will give the practical, step-by-step guides to get started with an Oasis: How you can install NOMAD Oasis, create example data, add schemas, and create ELNs.",
   "instructionalMethod": [

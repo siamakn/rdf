@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "30de2757-10ad-4230-94dd-82a6a6fc08ef",
+  "id": "http://example.org/base/30de2757-10ad-4230-94dd-82a6a6fc08ef",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial is dedicated to FAIR data management of materials science data based on the NOMAD platform.\n\nWe will cover the whole data-life cycle: starting with data on your hard drive, we learn how to prepare, upload, publish data, and reference them with a DOI. Furthermore, we will learn how to explore, download, and use data that were published on NOMAD before. We will perform these steps with NOMAD's graphical user interface and its APIs. This is just one installment in a series of tutorials; other tutorials will cover data analysis, lab notebooks, using NOMAD locally (NOMAD Oasis), workflows, and much more.",
   "instructionalMethod": [

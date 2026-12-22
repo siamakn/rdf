@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "cc8cbf79-bf4c-4b45-9515-e52438f83fae",
+  "id": "http://example.org/base/cc8cbf79-bf4c-4b45-9515-e52438f83fae",
   "type": "schema:LearningResource",
   "dct:description": "This repository has been archived in favour of a general AreaC documentation page. The new repository can be found in FAIRmat-NFDI/AreaC-DOC.",
   "instructionalMethod": [

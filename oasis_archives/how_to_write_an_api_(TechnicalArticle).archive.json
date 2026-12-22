@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "How to write an API (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write an API (Technical Article)",
+    "title": "How to write an API",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/apis.html",
+    "language": "en",
+    "description": "This guide explains how to develop a custom API in NOMAD using the plugin system. It walks you through creating a FastAPI app, registering it as a plugin entry point using APIEntryPoint, and integrating it into a NOMAD distribution. Youll learn how to define your APIs structure using a Python package, configure it with pyproject.toml, and build endpoints using FastAPI. This enables extending NOMAD with custom services accessible via new API routes. A working example and links to plugin development best practices are also provided.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Custom API",
+      "Develop Plugin",
+      "Plugin Entry Points"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-14",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "9346daad-6472-4d12-b9fd-3bb366bb910f",
+  "id": "http://example.org/base/9346daad-6472-4d12-b9fd-3bb366bb910f",
   "type": "schema:LearningResource",
   "dct:description": "This documentation explains how to use the MappingParser framework in NOMAD to write data into archive files from various source formats (e.g., XML, HDF5). It details the abstract structure of MappingParser, including its subclasses (XMLParser, HDF5Parser, and MetainfoParser), and illustrates how to define data transformations using a Mapper. Mappers can handle direct path mapping (Map), functional transformations (Evaluate), or nested mappers (Mapper). The guide includes examples of converting HDF5 content into NOMAD archive sections with annotated metainfo schemas.",
   "instructionalMethod": [

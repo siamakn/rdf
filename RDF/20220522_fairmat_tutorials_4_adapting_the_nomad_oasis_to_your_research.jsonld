@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "824ad7b3-1496-4f1d-b41a-4d689c04a9a8",
+  "id": "http://example.org/base/824ad7b3-1496-4f1d-b41a-4d689c04a9a8",
   "type": "schema:LearningResource",
   "dct:description": "In this FAIRmat tutorial Markus Scheidgen talks about adapting the NOMAD Oasis to your research.\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fair-di.eu/fairmat-tutori...\n\nTutorial 4:    • FAIRmat Tutorials 4: NOMAD Oasis and ...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

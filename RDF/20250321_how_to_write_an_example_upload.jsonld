@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "ab7ba2f7-fa40-4604-9843-54cc8d2894ac",
+  "id": "http://example.org/base/ab7ba2f7-fa40-4604-9843-54cc8d2894ac",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to create example uploads in NOMAD using the plugin system. Example uploads provide users with ready-to-use datasets for demonstration, education, or testing purposes. The guide covers how to define an ExampleUploadEntryPoint, how to structure and register the upload, and different ways to include datasuch as embedding it in the plugin, downloading from external URLs, or dynamically generating it with custom code. Example uploads appear in the NOMAD GUI and can be instantiated by users with a single click.",
   "instructionalMethod": [

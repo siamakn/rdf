@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Access data via API (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Access data via API (Technical Article)",
+    "title": "Access data via API",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/access_api.html",
+    "language": "en",
+    "description": "This video tutorial introduces the basics of using the NOMAD API. It demonstrates how to make simple data requests and interact with the platform programmatically. While the video reflects an earlier version of the NOMAD interface, all functionalities shown remain valid. A link to the NOMAD test installation is provided for practice and experimentation.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API"
+    ],
+    "keyword": [
+      "Query Data",
+      "Upload Data"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2023-12-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

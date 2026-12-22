@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "fedb22df-a70c-471e-baf1-c602ffe7e81c",
+  "id": "http://example.org/base/fedb22df-a70c-471e-baf1-c602ffe7e81c",
   "type": "schema:LearningResource",
   "dct:description": "This reference page describes how annotations enhance schema definitions in NOMAD by providing metadata that guides visualization, data entry, search behavior, and more. It covers annotation structures for ELNs, browser views, display options, and plotting using Plotly. Special annotations like label_quantity and tabular are explained for organizing tabular data and customizing data entry forms. Advanced features include plot configuration via Python or YAML, and visualization of HDF5 datasets with H5Web. The page includes usage examples and reference models to help users apply annotations effectively in their custom schemas or plugins.",
   "instructionalMethod": [

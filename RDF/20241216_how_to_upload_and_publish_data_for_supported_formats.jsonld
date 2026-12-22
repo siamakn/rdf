@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f8cdaf89-9931-46ef-914f-70023d839b62",
+  "id": "http://example.org/base/f8cdaf89-9931-46ef-914f-70023d839b62",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to upload and publish data to the NOMAD Repository using supported file formats. It covers file preparation, upload methods, processing, metadata annotation, access control, and DOI assignment. The guide also includes strategies for handling large datasets, automation via API, and special considerations for sensitive data like VASP POTCAR files. Ideal for users looking to contribute FAIR data efficiently and reproducibly.",
   "instructionalMethod": [

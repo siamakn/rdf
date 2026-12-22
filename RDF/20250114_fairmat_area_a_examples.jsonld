@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "3f3cede2-99ae-4349-99bf-0fda8a6a4125",
+  "id": "http://example.org/base/3f3cede2-99ae-4349-99bf-0fda8a6a4125",
   "type": "schema:LearningResource",
   "dct:description": "This is a repository to support learning resources created by FAIRmat Area A such as NOMAD tutorials, users meeting sessions etc.",
   "instructionalMethod": [

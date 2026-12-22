@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "87b69370-3b10-4615-af51-cab3ac18a9e9",
+  "id": "http://example.org/base/87b69370-3b10-4615-af51-cab3ac18a9e9",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to manage large numerical datasets in NOMAD using HDF5-based quantity types. It introduces HDF5Reference and HDF5Dataset for referencing and embedding large arrays in external or internal HDF5 files, describes serialization behaviors, and demonstrates how to visualize HDF5-stored data using H5Web. The document also outlines how to annotate schemas to enable composite plots and previews in the NOMAD user interface.",
   "instructionalMethod": [

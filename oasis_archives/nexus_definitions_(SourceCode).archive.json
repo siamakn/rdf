@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "NeXus definitions (Source Code)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NeXus definitions (Source Code)",
+    "title": "NeXus definitions",
+    "identifier": "https://github.com/FAIRmat-NFDI/nexus_definitions",
+    "language": "en",
+    "description": "Definitions of the NeXus Standard File Structure and Contents",
+    "instructional_method": [
+      "Reference",
+      "Tutorial",
+      "How To",
+      "Explanation"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Git Repo"
+    ],
+    "format": [
+      "Source Code"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "NeXus"
+    ],
+    "keyword": [
+      "NeXus Ontology",
+      "NeXus data modeling",
+      "Data Modeling"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2025-06-11"
+  }
+}

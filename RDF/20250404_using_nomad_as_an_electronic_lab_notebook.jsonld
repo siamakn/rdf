@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "4770bb41-2e78-4bbc-a9e5-06934a7accdb",
+  "id": "http://example.org/base/4770bb41-2e78-4bbc-a9e5-06934a7accdb",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial demonstrates how to use NOMADs built-in Electronic Lab Notebook (ELN) functionality to document experimental workflows. It guides users through creating structured entries for substances, samples, instruments, processes, and measurements using predefined schemas. The tutorial also explains how to interlink these entries into workflows, visualize them through interactive graphs, and group them under experiments. Additionally, it covers how to explore and filter ELN data efficiently using NOMADs search tools and customizable widgets. The tutorial is based on a real-world example involving polymer thin-film preparation and UV-Vis spectroscopy.",
   "instructionalMethod": [

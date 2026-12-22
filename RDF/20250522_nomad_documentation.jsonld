@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "d4fbc946-e009-486f-bb71-3d2a74ba7939",
+  "id": "http://example.org/base/d4fbc946-e009-486f-bb71-3d2a74ba7939",
   "type": "schema:LearningResource",
   "dct:description": "This is the primary documentation portal for NOMAD, the FAIR data platform for materials science. It showcases NOMAD's data management, sharing and publication capabilities, offering structured access to tutorials, how-to guides, technical references and explanations. The portal also connects users to community resources, development guidelines, and support channels.",
   "instructionalMethod": [

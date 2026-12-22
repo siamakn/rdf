@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "87350363-67a3-42fa-9058-b68f02e30809",
+  "id": "http://example.org/base/87350363-67a3-42fa-9058-b68f02e30809",
   "type": "schema:LearningResource",
   "dct:description": "In this tutorial, you'll learn how to use NOMAD to manage and organize your materials-science research data. Whether you are working with computational or experimental data, NOMAD's graphical user interface makes it easy to upload, share, explore, and analyze your data.\nThis hands-on tutorial will focus on using NOMAD to improve collaboration in your research projects and to ensure that your data adheres to the FAIR data principles (Findable, Accessible, Interoperable, and Reusable).\n\nThis tutorial was held online on February 26, 2025, as part of the FAIRmat Tutorials series.\nEvent page: https://events.fairmat-nfdi.eu/event/34/\n \n📄 TUTORIAL DOCUMENTATION\nFollow along with the full tutorial guide here:\n🔗 https://fairmat-nfdi.github.io/FAIRmat-tutorial-16/\n\n📁 DOWNLOAD SLIDES & EXAMPLE FILES\nGrab all the slides and example files used in the tutorial:\n🔗 https://github.com/FAIRmat-NFDI/FAIRmat-tutorial-16/raw/refs/heads/main/tutorial_16_materials.zip\n\n💬 JOIN OUR COMMUNITY ON DISCORD\nHave questions or want to connect with other researchers using NOMAD?\nJoin the NOMAD Discord server and be part of the conversation!\n🔗 https://discord.gg/Gyzx3ukUw8\n\n⚠️ Disclaimer: NOMAD is under continuous development based on input and feedback from the scientific community. Therefore, features, services, or interface may have changed since this video was recorded.\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

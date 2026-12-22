@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorials 333: Bayesian Optimization, structured Gaussian processes, hypothesis learning (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorials 333: Bayesian Optimization, structured Gaussian processes, hypothesis learning (Video File)",
+    "title": "FAIRmat Tutorials 333: Bayesian Optimization, structured Gaussian processes, hypothesis learning",
+    "identifier": "https://www.youtube.com/watch?v=7lBEOd372Is",
+    "language": "en",
+    "description": "Sergei V. Kalinin talks about:\nBayesian Optimization, structured Gaussian processes, and hypothesis learning for materials and physical discovery.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 3:    • FAIRmat Tutorials 3: Introduction to ...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "API",
+      "Analyze",
+      "AI",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "AI Toolkit",
+      "Simulation"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2022-04-12",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDWZS2Gacn92Jyl8NA-FY1z2"
+      }
+    ]
+  }
+}

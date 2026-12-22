@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "525e8f22-8a98-48bd-8e36-836be497b00f",
+  "id": "http://example.org/base/525e8f22-8a98-48bd-8e36-836be497b00f",
   "type": "schema:LearningResource",
   "dct:description": "Definitions of the NeXus Standard File Structure and Contents ",
   "instructionalMethod": [

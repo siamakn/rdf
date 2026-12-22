@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "Command Line Interface (CLI) (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Command Line Interface (CLI) (Technical Article)",
+    "title": "Command Line Interface (CLI)",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/cli.html",
+    "language": "en",
+    "description": "This reference page provides an overview and detailed reference for NOMADs Command Line Interface (CLI). The CLI allows users to interact with NOMADs core functionalities directly from the terminal, including managing uploads, processing data, querying the archive, and performing administrative tasks. It is structured using the click framework and exposes a wide range of subcommands grouped by functionality. This documentation is auto-generated using mkdocs-click.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Command Line Interface"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2023-05-09",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

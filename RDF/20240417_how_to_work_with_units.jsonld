@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "1c33df69-4041-4f08-bd1f-28d520a99451",
+  "id": "http://example.org/base/1c33df69-4041-4f08-bd1f-28d520a99451",
   "type": "schema:LearningResource",
   "dct:description": "This documentation explains how units are handled in the NOMAD infrastructure, ensuring consistency and correctness in scientific data processing. It covers unit definitions using the Pint library, best practices for storing and displaying quantities with units, and how to use the nomad.units package to ensure interoperable unit conversions in Python. It also demonstrates how display units can differ from storage units, allowing user-specific preferences in the GUI via ELN annotations.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "83adc3de-4bcd-4deb-bb5d-705070c88d34",
+  "id": "http://example.org/base/83adc3de-4bcd-4deb-bb5d-705070c88d34",
   "type": "schema:LearningResource",
   "dct:description": "In this hands-on demonstration, Amir Golparvar introduces the Custom Excel Parser within the NOMAD Plug-ins.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 9: Plugins: Python s...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

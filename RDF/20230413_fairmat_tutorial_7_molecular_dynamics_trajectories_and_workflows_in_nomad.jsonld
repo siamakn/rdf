@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "145d300d-98e1-4bf9-bf9c-4b1e4ce22ed4",
+  "id": "http://example.org/base/145d300d-98e1-4bf9-bf9c-4b1e4ce22ed4",
   "type": "schema:LearningResource",
   "dct:description": "The FAIRmat team has recently extended the NOMAD infrastructure to support trajectories and workflows, including classical molecular dynamics simulations. This interactive tutorial will walk users through the new features, demonstrating how to upload data, assess the system composition and equilibration, explore the trajectory metadata, and extract archive entries to perform detailed analyses.",
   "instructionalMethod": [

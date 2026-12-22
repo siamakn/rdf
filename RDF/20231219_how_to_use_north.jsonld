@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "6145f199-9742-44c4-88fe-e0c2e4d052a7",
+  "id": "http://example.org/base/6145f199-9742-44c4-88fe-e0c2e4d052a7",
   "type": "schema:LearningResource",
   "dct:description": "",
   "instructionalMethod": [

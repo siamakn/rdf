@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "1600d931-b50b-40c0-8347-918fd6be01a8",
+  "id": "http://example.org/base/1600d931-b50b-40c0-8347-918fd6be01a8",
   "type": "schema:LearningResource",
   "dct:description": "This is the documentation for the NOMAD plugin for heterogeneous catalysis data. It provides an overview of the supported entry types, their sub-sections and quantities and a guide of how to use the plugin and effectively manage and share catalysis research data in NOMAD.",
   "instructionalMethod": [

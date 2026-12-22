@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "ae6487c3-6ae7-4e85-9876-7fb063781855",
+  "id": "http://example.org/base/ae6487c3-6ae7-4e85-9876-7fb063781855",
   "type": "schema:LearningResource",
   "dct:description": "José Marquez demonstrates how to setup the electronic lab notebook eLabFTW for a simple lab.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 2:    • FAIRmat Tutorials 2: Electronic Lab N...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

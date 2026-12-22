@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Matthias Scheffler: Making the Data Revolution Happen (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Matthias Scheffler: Making the Data Revolution Happen (Video File)",
+    "title": "Matthias Scheffler: Making the Data Revolution Happen",
+    "identifier": "https://www.youtube.com/watch?v=2Zs_px65T7c",
+    "language": "en",
+    "description": "Matthias Scheffler gives an overview talk at our first set of tutorials on Publishing and Exploring Data with NOMAD.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 1:    • FAIRmat tutorials 1: Publishing and E...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General RDM"
+    ],
+    "keyword": [
+      "FAIR principles",
+      "Introduction"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2022-02-01",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDU5Hy3ohE4OH4b3GdH0S3zO"
+      }
+    ]
+  }
+}

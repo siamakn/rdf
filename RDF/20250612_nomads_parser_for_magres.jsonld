@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "526e0c04-d191-41b7-a124-168168312c3f",
+  "id": "http://example.org/base/526e0c04-d191-41b7-a124-168168312c3f",
   "type": "schema:LearningResource",
   "dct:description": "This is a parser plugin for the magres file format developed in the CCP-NC for Nuclear Magnetic Resonance (NMR) data.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "1c5d3008-7274-4d9d-beaa-fd5cd10ba134",
+  "id": "http://example.org/base/1c5d3008-7274-4d9d-beaa-fd5cd10ba134",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to use NOMADs built-in tabular parser to import and structure data from Excel and CSV files. It covers different parsing modes (by column, row, and nested sections), schema annotations, and how to define paths and quantities for automatic data population. The tutorial also demonstrates how to manage multiple entries, use custom YAML schemas, and link data across sections using referencesenabling efficient data handling for experimental inventories, measurements, and structured archives.",
   "instructionalMethod": [

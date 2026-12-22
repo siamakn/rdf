@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "349fb5c5-33d5-43f1-a4bc-b6d3b637f633",
+  "id": "http://example.org/base/349fb5c5-33d5-43f1-a4bc-b6d3b637f633",
   "type": "schema:LearningResource",
   "dct:description": "This documentation introduces NOMADs bottom-up approach to FAIR data management. It explains how raw files are uploaded, organized, and automatically processed into machine-actionable data entries through parsing, normalization, and indexing. The roles of mainfiles, entries, datasets, and schema-based customization are clarified, including the function of ELNs and custom archive files. It also outlines how NOMAD supports heterogeneous data formats and provides structured access to processed data via search interfaces and APIs.",
   "instructionalMethod": [

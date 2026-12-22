@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Processing (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Processing (Technical Article)",
+    "title": "Processing",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/processing.html",
+    "language": "en",
+    "description": "This page describes how NOMAD processes raw files into structured, schema-based data entries through a series of steps including matching, parsing, normalization, and data persistence. It explains the processing lifecycle, triggering mechanisms, plugin customization, and various scenarios (e.g., one file to multiple entries, or file-based ELN automation). Users and developers will gain a clear understanding of how processing works in NOMAD, how to extend it using plugins and schema normalizers, and how to manage workflows for computational and experimental data.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Data processing",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-05-23",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

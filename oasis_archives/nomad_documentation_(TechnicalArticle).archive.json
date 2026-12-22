@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Documentation (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Documentation (Technical Article)",
+    "title": "NOMAD Documentation",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/",
+    "language": "en",
+    "description": "This is the primary documentation portal for NOMAD, the FAIR data platform for materials science. It showcases NOMAD's data management, sharing and publication capabilities, offering structured access to tutorials, how-to guides, technical references and explanations. The portal also connects users to community resources, development guidelines, and support channels.",
+    "instructional_method": [
+      "Tutorial",
+      "Explanation",
+      "How To",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Publish",
+      "Explore",
+      "Analyze",
+      "ELN",
+      "API",
+      "Oasis Customization",
+      "Oasis Installation",
+      "Oasis Configuration",
+      "NOMAD Plugins",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "login",
+      "register",
+      "Introduction",
+      "Upload Data",
+      "Create Dataset",
+      "Get DOI",
+      "Manage Members",
+      "Supported Files",
+      "Filter Menu",
+      "Widgets",
+      "Dashboard",
+      "Built-in Schema",
+      "NORTH",
+      "Custom YAML Schema",
+      "Base Section",
+      "Tabular Parser YAML",
+      "NeXus Data Converter",
+      "Write Example Upload",
+      "Write App",
+      "Write Normalizer",
+      "Write Parser",
+      "Write Schema Package",
+      "Develop Plugin",
+      "Install Plugin",
+      "Install Oasis",
+      "Configure Oasis"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2025-05-22"
+  }
+}

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "32387259-c4cd-4f8b-9a2e-214d9fad6048",
+  "id": "http://example.org/base/32387259-c4cd-4f8b-9a2e-214d9fad6048",
   "type": "schema:LearningResource",
   "dct:description": "This guide provides comprehensive instructions on creating schema packages in NOMAD using the plugin system. It covers defining custom metainfo schemas in Python, registering them through plugin entry points, and using schema packages to structure and validate scientific data. Youll learn how to organize quantities and sections, extend existing NOMAD schemas, implement normalization logic, version schemas safely, and even migrate old data. This is essential for developers and Oasis administrators aiming to define domain-specific models, support ELN usage, or enhance parsing workflows with structured metadata.",
   "instructionalMethod": [

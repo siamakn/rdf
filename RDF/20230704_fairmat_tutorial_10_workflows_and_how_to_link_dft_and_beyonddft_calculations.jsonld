@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "201de5c4-eae7-442c-8e86-e5d5bcfd7786",
+  "id": "http://example.org/base/201de5c4-eae7-442c-8e86-e5d5bcfd7786",
   "type": "schema:LearningResource",
   "dct:description": "In this tutorial, José Pizarro introduces workflows for electronic-structure data using NOMAD and how to link DFT and beyond-DFT calculations.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 10: FAIR electronic-...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

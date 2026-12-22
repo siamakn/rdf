@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "226ffa20-d14b-4cdb-93c9-4c0b8b33d71a",
+  "id": "http://example.org/base/226ffa20-d14b-4cdb-93c9-4c0b8b33d71a",
   "type": "schema:LearningResource",
   "dct:description": "This page explains how NOMAD represents and organizes structured data using its custom schema language, the NOMAD Metainfo. It introduces key concepts such as sections, quantities, base and specific schemas, and the EntryArchive structure. Users will learn how data in NOMAD is modeled, validated, and made machine-interpretable for FAIR compliance, interoperability, and advanced data analysis. The guide also covers the use of archive files, schema contribution mechanisms, and how structured metadata enables powerful search, visualization, and automation tools.",
   "instructionalMethod": [

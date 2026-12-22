@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c2120202-9847-4924-b2c2-77443ef62e5a",
+  "id": "http://example.org/base/c2120202-9847-4924-b2c2-77443ef62e5a",
   "type": "schema:LearningResource",
   "dct:description": "A comprehensive step-by-step guide for developers to set up the NOMAD development environment. It covers cloning the source code, creating Python and Node.js environments, installing dependencies, running NOMAD services with Docker, configuring JupyterHub, executing backend and frontend tests, and building the application. The guide also includes setup instructions for Visual Studio Code and tips for plugin development using nomad-distro-dev.",
   "instructionalMethod": [

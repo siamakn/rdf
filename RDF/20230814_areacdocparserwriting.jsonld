@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c74445ec-aea6-4009-b348-460e8acaee3c",
+  "id": "http://example.org/base/c74445ec-aea6-4009-b348-460e8acaee3c",
   "type": "schema:LearningResource",
   "dct:description": "This repository updates and expands upon the \"how to write a parser\" documentation in the older NOMAD docs: https://nomad-lab.eu/prod/rae/docs/developers.html",
   "instructionalMethod": [

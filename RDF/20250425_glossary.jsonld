@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "b7645145-b11f-4a16-ad8f-415b7d6dea43",
+  "id": "http://example.org/base/b7645145-b11f-4a16-ad8f-415b7d6dea43",
   "type": "schema:LearningResource",
   "dct:description": "This reference page provides a comprehensive glossary of terms used throughout the NOMAD documentation and platform. It defines key concepts such as entries, uploads, parsers, schemas, quantities, and processed data, along with project-specific terminology like ELNs, plugins, and deployments. This glossary ensures consistent understanding of the NOMAD ecosystem among developers, data stewards, and users by clarifying domain-specific language and relationships within the NOMAD infrastructure.",
   "instructionalMethod": [

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "Introduction to plugins (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Introduction to plugins (Technical Article)",
+    "title": "Introduction to plugins",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/plugins/plugins.html",
+    "language": "en",
+    "description": "This guide introduces the plugin system of NOMAD, which allows administrators and developers to customize NOMAD installations by adding functionality through Python packages. It explains the anatomy of a plugin, including entry points for parsers, apps, normalizers, APIs, and schema packages. The guide provides recommendations for naming conventions, testing with pytest, formatting with ruff, and documenting with mkdocs. It also outlines how to publish plugins via GitHub or PyPI and how to control plugin activation through the nomad.yaml configuration file.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Install Plugin",
+      "Plugin Template Repository",
+      "Plugin Entry Points"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-14",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

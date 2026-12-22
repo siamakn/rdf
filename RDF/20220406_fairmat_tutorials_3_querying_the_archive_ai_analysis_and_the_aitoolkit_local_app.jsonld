@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "46b11829-969c-4978-b1f6-266767a8af35",
+  "id": "http://example.org/base/46b11829-969c-4978-b1f6-266767a8af35",
   "type": "schema:LearningResource",
   "dct:description": "Luigi Sbailò demonstrates: Querying the Archive, Artificial-Intelligence analysis, and (23:40) introducing the AI-toolkit local app\n\nLink to the notebook discussed in the video:\nhttps://nomad-lab.eu/prod/analytics/p...\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 3:    • FAIRmat Tutorials 3: Introduction to ...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

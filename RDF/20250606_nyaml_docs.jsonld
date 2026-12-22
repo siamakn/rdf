@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "e1df437d-deb5-46b4-ad3d-2a9d7a272a29",
+  "id": "http://example.org/base/e1df437d-deb5-46b4-ad3d-2a9d7a272a29",
   "type": "schema:LearningResource",
   "dct:description": "The NeXus data format, described by the NeXus Definition Language (NXDL), represents a concerted effort aimed at facilitating data exchange within scientific communities, particularly among those engaged in neutron, X-ray, and muon research J. Appl. Cryst. (2015). 48, 301-305. The data format is also being used by the material science community under the project NeXus-FAIRmat supporting FAIR (Findable, Accessible, Interoperable and Reuseable) data principle. It serves as a standardized framework for both data exchange and storage. At its core, the NeXus Definition Language (NXDL) functions as the cornerstone through which scientists delineate the nomenclature and organizational structure of information within NeXus data files, tailored to specific scientific techniques.",
   "instructionalMethod": [

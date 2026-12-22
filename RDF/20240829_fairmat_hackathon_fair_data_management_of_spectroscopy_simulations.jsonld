@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f951fed0-6ed3-4568-ac8e-b282b084c460",
+  "id": "http://example.org/base/f951fed0-6ed3-4568-ac8e-b282b084c460",
   "type": "schema:LearningResource",
   "dct:description": "This documentation page will provide foundational knowledge for creating parser plugins in NOMAD to manage computational data of spectroscopy simulations. We will use the nomad-simulations package to populate our data schema and extend it when needed. The steps are more general and can be used to create any parser plugin, but in here we will use examples specifically related with theoretical spectroscopy simulations.",
   "instructionalMethod": [

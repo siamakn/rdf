@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "2789da31-2ba0-4335-bd13-ac9a4b7d2dd3",
+  "id": "http://example.org/base/2789da31-2ba0-4335-bd13-ac9a4b7d2dd3",
   "type": "schema:LearningResource",
   "dct:description": "This reference page provides an overview and detailed reference for NOMADs Command Line Interface (CLI). The CLI allows users to interact with NOMADs core functionalities directly from the terminal, including managing uploads, processing data, querying the archive, and performing administrative tasks. It is structured using the click framework and exposes a wide range of subcommands grouped by functionality. This documentation is auto-generated using mkdocs-click.",
   "instructionalMethod": [

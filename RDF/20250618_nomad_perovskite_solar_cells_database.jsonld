@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "ed6477c3-2459-4b82-ad64-a29f7afd7800",
+  "id": "http://example.org/base/ed6477c3-2459-4b82-ad64-a29f7afd7800",
   "type": "schema:LearningResource",
   "dct:description": "\n\nWelcome to the NOMAD plugin for the Perovskite Solar Cell Database. This project aims to provide a FAIR and open-access interface for the perovskite solar cells database in NOMAD and related data sources. Additionally, it has data models and schemas for defining ions and halide hybrid-perovskite compositions. The data can be accessed via the NOMAD API and explored in the NOMAD Solar Cell Search App.",
   "instructionalMethod": [

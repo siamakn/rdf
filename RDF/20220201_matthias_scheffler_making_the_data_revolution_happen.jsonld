@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c7a030bc-953d-4ba2-bcba-9e412b2611a7",
+  "id": "http://example.org/base/c7a030bc-953d-4ba2-bcba-9e412b2611a7",
   "type": "schema:LearningResource",
   "dct:description": "Matthias Scheffler gives an overview talk at our first set of tutorials on Publishing and Exploring Data with NOMAD.\n\nMore info on the FAIRmat tutorial series here\n\nwebsite: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nTutorial 1:    • FAIRmat tutorials 1: Publishing and E...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

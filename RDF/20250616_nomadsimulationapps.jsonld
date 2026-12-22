@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "05d06104-fd78-4f72-8deb-5fbc72897b22",
+  "id": "http://example.org/base/05d06104-fd78-4f72-8deb-5fbc72897b22",
   "type": "schema:LearningResource",
   "dct:description": "A repository for housing NOMAD's collection of simulation app plugins.",
   "instructionalMethod": [

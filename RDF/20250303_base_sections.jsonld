@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "60466a4d-b68d-45d7-9d9a-b4846bcab814",
+  "id": "http://example.org/base/60466a4d-b68d-45d7-9d9a-b4846bcab814",
   "type": "schema:LearningResource",
   "dct:description": "This reference page introduces the nomad.datamodel.metainfo.basesections package, which provides standardized base section definitions for use in materials science schemas. These base sections promote consistency, reusability, and interoperability across NOMAD schemas and enable advanced platform features such as workflow visualization. Developers are encouraged to inherit from these base sections when designing custom schemas to align with NOMADs core structure and ensure compatibility with built-in functionality.",
   "instructionalMethod": [

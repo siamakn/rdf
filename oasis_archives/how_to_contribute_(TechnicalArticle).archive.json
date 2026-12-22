@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "How to contribute (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to contribute (Technical Article)",
+    "title": "How to contribute",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/develop/contrib.html",
+    "language": "en",
+    "description": "A comprehensive guide for developers and collaborators on how to contribute to the NOMAD project. This page explains how to report issues, propose new features, contribute code via GitHub or GitLab, and maintain a clean Git history. It covers NOMAD's branching model, merge and pull request procedures, changelog formatting, documentation contributions, plugin integration, and CI/CD pipelines. The guide supports both casual contributors and core developers within the NOMAD ecosystem.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Introduction",
+      "Git Best Practices",
+      "NOMAD Contribution"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-12-16",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "Code guidelines (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Code guidelines (Technical Article)",
+    "title": "Code guidelines",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/code_guidelines.html",
+    "language": "en",
+    "description": "This reference page outlines the coding standards and best practices for contributing to the NOMAD project. It covers principles for code clarity, structure, and maintainability; formatting and testing requirements; documentation expectations; naming conventions; and structured logging. The guidelines ensure consistency across the NOMAD codebase, facilitate collaborative development, and help maintain high code quality through CI/CD enforcement. Contributors are expected to follow Pythonic principles, Clean Code practices, and use tools like linters, formatters, and automated documentation generation.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Introduction",
+      "Git Best Practices",
+      "NOMAD Python Package"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2023-12-12",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

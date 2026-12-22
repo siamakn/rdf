@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD How-to guides (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD How-to guides (Technical Article)",
+    "title": "NOMAD How-to guides",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/overview.html",
+    "language": "en",
+    "description": "This page provides categorized how-to guides for using, customizing, and developing the NOMAD platform. It supports a wide range of users � from researchers managing and exploring data via the web interface and APIs, to data stewards and developers configuring NOMAD Oasis or contributing plugins and code. Each guide offers practical, task-oriented instructions, making it easier to work with data, extend functionality, and self-host NOMAD services.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Publish",
+      "Explore",
+      "Analyze",
+      "ELN",
+      "API",
+      "Oasis Customization",
+      "Oasis Installation",
+      "Oasis Configuration",
+      "NOMAD Plugins",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "login",
+      "register",
+      "Introduction",
+      "Upload Data",
+      "Create Dataset",
+      "Get DOI",
+      "Manage Members",
+      "Supported Files",
+      "Filter Menu",
+      "Widgets",
+      "Dashboard",
+      "NORTH",
+      "Built-in Schema",
+      "Custom YAML Schema",
+      "Tabular Parser YAML",
+      "Base Section",
+      "NeXus Data Converter",
+      "Write App",
+      "Write Example Upload",
+      "Write Normalizer",
+      "Configure Oasis",
+      "Install Oasis",
+      "Write Parser",
+      "Write Schema Package",
+      "Develop Plugin",
+      "Install Plugin"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2024-04-25",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

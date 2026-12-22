@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "a282fdd5-459c-4bd1-8f8f-7e0119af53dd",
+  "id": "http://example.org/base/a282fdd5-459c-4bd1-8f8f-7e0119af53dd",
   "type": "schema:LearningResource",
   "dct:description": "A NOMAD plugin containing the section definitions of a standard Nudged Elastic Band (NEB) workflow.",
   "instructionalMethod": [

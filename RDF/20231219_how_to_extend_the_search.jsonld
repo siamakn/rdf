@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "ecd382c9-edd4-4af2-a714-1f10ed893ef7",
+  "id": "http://example.org/base/ecd382c9-edd4-4af2-a714-1f10ed893ef7",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to extend the NOMAD search functionality by modifying the Elasticsearch index definitions through Metainfo annotations. It covers the underlying architecture of NOMADs search system, including the entry index, materials index, and material entries. The documentation shows how to annotate quantities using the a_elasticsearch extension to enable custom data to be indexed and searchable via both the API and future web interface. The guide also touches on conventions for indexing and extending parser outputs for custom search integration.",
   "instructionalMethod": [

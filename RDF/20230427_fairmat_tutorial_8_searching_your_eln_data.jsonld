@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "b6a4c6f6-cbe7-4b07-9a34-d45fd001fa9e",
+  "id": "http://example.org/base/b6a4c6f6-cbe7-4b07-9a34-d45fd001fa9e",
   "type": "schema:LearningResource",
   "dct:description": "In the last session of this tutorial series, José Marquez demonstrates how to search your ELN data.\n\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 8: Using NOMAD as an...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

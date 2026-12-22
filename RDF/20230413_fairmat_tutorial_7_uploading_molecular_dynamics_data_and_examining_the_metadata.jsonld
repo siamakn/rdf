@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "5083e6c1-4520-458a-89d7-991b38f87efa",
+  "id": "http://example.org/base/5083e6c1-4520-458a-89d7-991b38f87efa",
   "type": "schema:LearningResource",
   "dct:description": "In this guided Tutorial, Joseph Rudzinski talks about uploading molecular dynamics data and examining the metadata. \n-For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/o... \n\n    Watch the rest of this tutorial here at    • https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

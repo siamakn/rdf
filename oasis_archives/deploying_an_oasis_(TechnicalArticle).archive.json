@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "Deploying an Oasis (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Deploying an Oasis (Technical Article)",
+    "title": "Deploying an Oasis",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/oasis/deploy.html",
+    "language": "en",
+    "description": "This how-to guide provides detailed instructions for deploying a NOMAD Oasis, a self-hosted instance of the NOMAD data management platform. It covers hardware requirements, deployment alternatives (e.g. using Docker Compose or Kubernetes), and step-by-step deployment on cloud providers such as AWS. The guide also explains how to install Docker, configure secure HTTPS connections, and access your Oasis instance. It is intended for technical users ready to move from configuring to operating a production or test NOMAD deployment.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Oasis Installation"
+    ],
+    "keyword": [
+      "Install Oasis"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-24",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

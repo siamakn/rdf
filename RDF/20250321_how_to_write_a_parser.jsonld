@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "2a7cd2d7-4509-4f89-b3ca-6e65bcf67e50",
+  "id": "http://example.org/base/2a7cd2d7-4509-4f89-b3ca-6e65bcf67e50",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to write a custom parser in NOMAD using the plugin system. It walks you through creating a ParserEntryPoint, implementing a Parser or MatchingParser class, defining file matching rules, and populating the NOMAD archive with extracted data. The document also covers best practices for parsing text files using regular expressions, working with the NOMAD metainfo system, and integrating schema extensions. Both command-line and Python-based parser execution are demonstrated, enabling developers to test and deploy custom data ingestion workflows.",
   "instructionalMethod": [

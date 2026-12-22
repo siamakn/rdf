@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "c1da663a-c9ce-4d71-a1b6-30e14206081a",
+  "id": "http://example.org/base/c1da663a-c9ce-4d71-a1b6-30e14206081a",
   "type": "schema:LearningResource",
   "dct:description": "In this fourth part of the 14th FAIRmat Tutorial, Joseph Rudzinski extends NOMAD-Simulations to support custom methods and outputs. \n\nThe GitHub Repository contains material used and provided during the tutorial: https://fairmat-nfdi.github.io/fairma...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 14: Developing schem...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "4b42f97e-f0b8-4ac5-828a-c38696e8d635",
+  "id": "http://example.org/base/4b42f97e-f0b8-4ac5-828a-c38696e8d635",
   "type": "schema:LearningResource",
   "dct:description": "In this fourth part, Chris Sturm displays how data is handled in NOMAD.\n\nYou can find the slides used under this link: https://box.hu-berlin.de/d/2f8ee9e64e...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 15: Use of pynxtools...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since this video was recorded. \n\nFor up-to-date information, please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

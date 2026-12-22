@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "440b7639-b748-43b9-ab1e-f57927725574",
+  "id": "http://example.org/base/440b7639-b748-43b9-ab1e-f57927725574",
   "type": "schema:LearningResource",
   "dct:description": "This page explains how to install the nomad-lab Python package, which provides access to NOMADs core functionality  including data parsing, normalization, and querying the NOMAD Archive  from a local Python environment. It offers installation options for stable PyPI releases, development versions via GitLab, and specific older versions. It also explains how to install optional dependencies tailored for parsing, infrastructure setup, and development.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "2c0d6a73-65c0-4b52-b527-ac890c561e86",
+  "id": "http://example.org/base/2c0d6a73-65c0-4b52-b527-ac890c561e86",
   "type": "schema:LearningResource",
   "dct:description": "IMSI workshop",
   "instructionalMethod": [],

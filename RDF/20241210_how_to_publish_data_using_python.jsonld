@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "40f69e0b-a0d7-40eb-af60-9ec0e3a43689",
+  "id": "http://example.org/base/40f69e0b-a0d7-40eb-af60-9ec0e3a43689",
   "type": "schema:LearningResource",
   "dct:description": "This guide explains how to upload, edit, and publish data to NOMAD using Python, rather than the web interface. It introduces a helper script (NOMAD_API.py) with pre-written functions for common actions such as authentication, dataset creation, file upload, metadata editing, and publishing. The workflow is demonstrated through a series of simple function calls using the requests library, making it easy to automate and integrate NOMAD data publishing into your research workflows.",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "9aece9ca-b15e-453b-97ac-ba659c1d9005",
+  "id": "http://example.org/base/9aece9ca-b15e-453b-97ac-ba659c1d9005",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial introduces users to NOMADs data exploration features, focusing on how to search, filter, and analyze materials-science data using the EXPLORE interface. It explains the use of filters, the search bar, and customizable widgets such as histograms, scatter plots, and periodic tables. Through real-world exampleslike finding alternative ETL materials for solar cells or studying Sn-based perovskite devicesusers learn how to construct complex queries, visualize results, and interpret data within NOMADs interactive dashboards.",
   "instructionalMethod": [

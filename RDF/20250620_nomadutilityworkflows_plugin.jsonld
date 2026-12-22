@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "edcf8157-735d-4be4-9c02-de3a60898a75",
+  "id": "http://example.org/base/edcf8157-735d-4be4-9c02-de3a60898a75",
   "type": "schema:LearningResource",
   "dct:description": "NOMAD's API and workflow functionalities provide users with a route to FAIR data management of complex and highthroughput processes. However, learning how to fully utilize these capabilities can be time consuming, or even intimidating depending on your programming background. This utility module aims to lower the barrier to using these tools, currently with 2 distinct sets of tools: 1. python API wrappers, and 2. automated workflow yaml generation for building custom workflows.",
   "instructionalMethod": [

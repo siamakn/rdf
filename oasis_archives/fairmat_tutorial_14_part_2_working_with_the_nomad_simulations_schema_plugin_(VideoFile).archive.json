@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 14 Part 2: Working with the NOMAD-Simulations schema plugin (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 14 Part 2: Working with the NOMAD-Simulations schema plugin (Video File)",
+    "title": "FAIRmat Tutorial 14 Part 2: Working with the NOMAD-Simulations schema plugin",
+    "identifier": "https://www.youtube.com/watch?v=qf5bkTetX68",
+    "language": "en",
+    "description": "In this second part of the 14th FAIRmat Tutorial, José Pizarro demonstrates working with the NOMAD-Simulations schema plugin.\n\nThe GitHub Repository contains material used and provided during the tutorial: https://fairmat-nfdi.github.io/fairma...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 14: Developing schem...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Develop NOMAD",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Simulation",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-05-15",
+    "date_modified": "2024-07-30",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDXiHpOKpRN_Phv14Qdqg7lp"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/fairmat-tutorial-14-computational-plugins/nomad_simulations/"
+      }
+    ]
+  }
+}

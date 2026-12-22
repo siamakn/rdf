@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "4c5cea20-a5d3-4b60-9d59-31c10ff607dd",
+  "id": "http://example.org/base/4c5cea20-a5d3-4b60-9d59-31c10ff607dd",
   "type": "schema:LearningResource",
   "dct:description": "This reference page outlines the coding standards and best practices for contributing to the NOMAD project. It covers principles for code clarity, structure, and maintainability; formatting and testing requirements; documentation expectations; naming conventions; and structured logging. The guidelines ensure consistency across the NOMAD codebase, facilitate collaborative development, and help maintain high code quality through CI/CD enforcement. Contributors are expected to follow Pythonic principles, Clean Code practices, and use tools like linters, formatters, and automated documentation generation.",
   "instructionalMethod": [

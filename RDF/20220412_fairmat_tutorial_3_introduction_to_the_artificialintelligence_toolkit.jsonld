@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "061506cc-197b-494e-a51f-12fd0b8805de",
+  "id": "http://example.org/base/061506cc-197b-494e-a51f-12fd0b8805de",
   "type": "schema:LearningResource",
   "dct:description": "This tutorial is dedicated to the NOMAD artificial-intelligence (AI) toolkit, the platform for running (jupyter) notebooks to analyse with AI tools the data contained in the NOMAD Archive. \n\nWe will cover, in an interactive, hands-on fashion, the several aspects of the AI-toolkit: the query over the NOMAD Archive via the NOMAD API, the basic notebooks for learning AI methods, and the advanced notebooks, where the workflow of relevant publications, in which AI is applied to materials science, can be interactively reproduced and further explored. Furthermore, we will introduce the local AI-toolkit app that allows to run a local version of the notebooks, e.g., to combine own data with the NOMAD Archive data. \n\nAt the end of the first day, few tutorial notebooks will be suggested to be perused by the participants before the second day starts. In the second day, break-out rooms will be organized, and in each room one of the selected tutorial notebooks will be discussed.",
   "instructionalMethod": [

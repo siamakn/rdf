@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "0db820b3-9dc9-487e-a35d-fdf6585589d0",
+  "id": "http://example.org/base/0db820b3-9dc9-487e-a35d-fdf6585589d0",
   "type": "schema:LearningResource",
   "dct:description": "In this second part of the 14th FAIRmat Tutorial, José Pizarro demonstrates working with the NOMAD-Simulations schema plugin.\n\nThe GitHub Repository contains material used and provided during the tutorial: https://fairmat-nfdi.github.io/fairma...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 14: Developing schem...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
   "instructionalMethod": [

@@ -92,7 +92,7 @@
     },
     "language": "schema:inLanguage"
   },
-  "id": "f19b8437-e28b-4956-b7fd-1a7befd8d770",
+  "id": "http://example.org/base/f19b8437-e28b-4956-b7fd-1a7befd8d770",
   "type": "schema:LearningResource",
   "dct:description": "A repository for housing NOMAD's collection of simulation parser plugins.",
   "instructionalMethod": [
