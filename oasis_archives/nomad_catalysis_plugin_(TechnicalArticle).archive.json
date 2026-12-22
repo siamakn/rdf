@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "entry_name": "nomad-catalysis-plugin (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "nomad-catalysis-plugin (Technical Article)",
+    "title": "nomad-catalysis-plugin",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-catalysis-plugin/",
+    "language": "en",
+    "description": "This is the documentation for the NOMAD plugin for heterogeneous catalysis data. It provides an overview of the supported entry types, their sub-sections and quantities and a guide of how to use the plugin and effectively manage and share catalysis research data in NOMAD.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "MIT License"
+    ],
+    "subject": [
+      "NOMAD Plugins",
+      "Develop NOMAD",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Catalysis",
+      "Heterogeneous Catalysis",
+      "Develop Plugin",
+      "Install Plugin"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-17",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-catalysis-plugin"
+      }
+    ]
+  }
+}

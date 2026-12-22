@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "How to access processed data (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to access processed data (Technical Article)",
+    "title": "How to access processed data",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/programmatic/archive_query.html",
+    "language": "en",
+    "description": "This guide explains how to use the ArchiveQuery class from the nomad-lab Python package to access processed data (archive data) from the NOMAD repository. It details both synchronous and asynchronous usage, including query construction, fetching and downloading entry data, converting results into pandas DataFrames, and working with nested structured data. It also covers query parameters, pagination, authentication, and advanced usage such as filtering and looping through large datasets.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API"
+    ],
+    "keyword": [
+      "Query Data"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2024-04-12",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

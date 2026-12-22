@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 7: Introduction to FAIRmat and NOMAD by Luca Ghiringhelli (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 7: Introduction to FAIRmat and NOMAD by Luca Ghiringhelli (Video File)",
+    "title": "FAIRmat Tutorial 7: Introduction to FAIRmat and NOMAD by Luca Ghiringhelli",
+    "identifier": "https://www.youtube.com/watch?v=ddE_4e50uIQ",
+    "language": "en",
+    "description": "In this talk, Luca Ghiringhelli opens the FAIRmat Tutorial on molecular dynamics trajectories and workflows in NOMAD with an introduction to FAIRmat and NOMAD. \n-For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\n    Watch the rest of this tutorial here at    • FAIRmat Tutorial 7: Molecular Dynamic...  \n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Introduction"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2023-04-13",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDXxq37e6zp83q3XK32Sj6ES"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://www.fairmat-nfdi.eu/uploads/documents/Tutorial%20documents/MDworkshop_FAIRmatIntro_upload.pdf"
+      }
+    ]
+  }
+}

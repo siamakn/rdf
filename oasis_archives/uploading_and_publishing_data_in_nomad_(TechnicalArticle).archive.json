@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "Uploading and Publishing Data in NOMAD (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Uploading and Publishing Data in NOMAD (Technical Article)",
+    "title": "Uploading and Publishing Data in NOMAD",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/upload_publish.html",
+    "language": "en",
+    "description": "This tutorial provides a complete walkthrough for uploading, sharing, and publishing research data in NOMAD using both computational and experimental examples. It introduces key components of the NOMAD platform�including uploads, entries, and datasets�and guides users through organizing files, processing data, assigning metadata, and obtaining DOIs. The tutorial also covers the use of NexusDataConverter for experimental data via the NOMAD GUI. By following this guide, users will gain practical skills to structure and publish FAIR-compliant data within NOMAD.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Publish"
+    ],
+    "keyword": [
+      "Upload Data",
+      "Create Dataset",
+      "Get DOI",
+      "Supported Files",
+      "Introduction",
+      "Nexus Data Converter"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

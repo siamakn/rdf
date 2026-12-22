@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 14 Part 3: Developing schemas and parsers for FAIR computational data storage (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 14 Part 3: Developing schemas and parsers for FAIR computational data storage (Video File)",
+    "title": "FAIRmat Tutorial 14 Part 3: Developing schemas and parsers for FAIR computational data storage",
+    "identifier": "https://www.youtube.com/watch?v=zcFkOk46cZY",
+    "language": "en",
+    "description": "In this third part of the 14th FAIRmat Tutorial, Nathan Daelman introduces the creation of Parser Plugins from scratch. \n\nThe GitHub Repository contains material used and provided during the tutorial: https://fairmat-nfdi.github.io/fairma...\n\nFor more info on the FAIRmat tutorial series, visit our website: https://www.fairmat-nfdi.eu/fairmat/o...\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 14: Developing schem...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Oasis Customization",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Base Section",
+      "Write Parser",
+      "Write Schema Package",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-07-30",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/fairmat-tutorial-14-computational-plugins/parser_plugins/"
+      }
+    ]
+  }
+}

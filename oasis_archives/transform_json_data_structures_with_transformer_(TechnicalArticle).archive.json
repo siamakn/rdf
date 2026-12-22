@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Transform JSON Data Structures with Transformer (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Transform JSON Data Structures with Transformer (Technical Article)",
+    "title": "Transform JSON Data Structures with Transformer",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/programmatic/json_transformer.html",
+    "language": "en",
+    "description": "This how-to guide explains how to use the Transformer class from the nomad-lab Python package to convert JSON data structures from one format into another. It demonstrates both basic and advanced transformations, including rule-based mappings, conditional logic using regex, nested structure handling, and reference reuse across rules. This is useful for integrating third-party data into NOMAD's archive format or preparing input data for NOMAD workflows in a structured and reusable way.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "API"
+    ],
+    "keyword": [
+      "JSON Transformer",
+      "Data processing"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-01-13",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

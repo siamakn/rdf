@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "entry_name": "STS Reader Documentation (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "STS Reader Documentation (Technical Article)",
+    "title": "STS Reader Documentation",
+    "identifier": "https://fairmat-nfdi.github.io/pynxtools-stm/",
+    "language": "en",
+    "description": "Note: Even though the reader name is STS reader, it also supports data from STM experiments. This is the first version of the reader according to the NeXus application definition NXsts (GitHub page) which is a generic template of concept definitions for STS and STM experiments. Later on, application definitions and readers specific to STM, STS, and AFM will be available. To stay up-to-date, keep visiting this page from time to time. From now onwards, when we mention STS, we are referring to both STM and STS techniques.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "NeXus",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "NeXus Ontology",
+      "NeXus data modeling",
+      "NeXus Data Converter",
+      "Scanning Tunneling Spectroscopy (STS)",
+      "Scanning Probe Microscopy (SPM)",
+      "Atomic Force Microscopy (AFM)"
+    ],
+    "date_created": "2025-06-20",
+    "date_modified": "2024-12-05",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/pynxtools-stm"
+      }
+    ]
+  }
+}

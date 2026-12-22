@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD CAMELS Plugin (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD CAMELS Plugin (Technical Article)",
+    "title": "NOMAD CAMELS Plugin",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-camels-plugin/",
+    "language": "en",
+    "description": "Plugin for HDF5 (.nxs) files coming from NOMAD CAMELS.. This plugin provides NOMAD schemas, parsers and a search app for data coming from NOMAD CAMELS. It allows you to automatically read and process your CAMELS measurement files in NOMAD and gives an easy-to-use search app to filter and search through all your measurements.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Git Repo",
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "MIT License"
+    ],
+    "subject": [
+      "CAMELS",
+      "NOMAD CAMELS"
+    ],
+    "keyword": [
+      "Install Plugin",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-16"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "How to write data to archive with MappingParser (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to write data to archive with MappingParser (Technical Article)",
+    "title": "How to write data to archive with MappingParser",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/mapping_parser.html",
+    "language": "en",
+    "description": "This documentation explains how to use the MappingParser framework in NOMAD to write data into archive files from various source formats (e.g., XML, HDF5). It details the abstract structure of MappingParser, including its subclasses (XMLParser, HDF5Parser, and MetainfoParser), and illustrates how to define data transformations using a Mapper. Mappers can handle direct path mapping (Map), functional transformations (Evaluate), or nested mappers (Mapper). The guide includes examples of converting HDF5 content into NOMAD archive sections with annotated metainfo schemas.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Write Parser",
+      "JSON Transformer",
+      "Data Modeling"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-02-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

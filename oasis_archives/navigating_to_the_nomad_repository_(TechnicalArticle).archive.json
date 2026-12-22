@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "entry_name": "Navigating to the NOMAD repository (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Navigating to the NOMAD repository (Technical Article)",
+    "title": "Navigating to the NOMAD repository",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/nomad_repo.html",
+    "language": "en",
+    "description": "This page provides an introduction to accessing the NOMAD Repository, outlining the available entry points to its stable and beta versions. It explains how users can navigate from the landing page to upload, manage, and explore materials science data. The guide highlights the differences between the stable release and the beta version, which features the latest updates and experimental features.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction"
+    ],
+    "date_created": "2025-05-22",
+    "date_modified": "2023-12-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 12: Introduction to NOMAD and NOMAD OASIS - Insights into technical aspects (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 12: Introduction to NOMAD and NOMAD OASIS - Insights into technical aspects (Video File)",
+    "title": "FAIRmat Tutorial 12: Introduction to NOMAD and NOMAD OASIS - Insights into technical aspects",
+    "identifier": "https://www.youtube.com/watch?v=mc5kZjeF7KU",
+    "language": "en",
+    "description": "Opening the 12th FAIRmat Tutorial, Markus Scheidgen gives a general introduction to NOMAD and NOMAD Oasis.\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 12: Getting Started ...   \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/ \n\nChapters:\n00:00 Introduction\n03:48 NFDI, FAIRmat, and NOMAD\n09:40 NOMAD and NOMAD OASIS\n18:55 NOMAD processing\n21:40 The data model behind NOMAD\n28:51 Data schemas\n40:26 Distributed data infrastructure\n41:23 Summary",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Base Section",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-03-28",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVuK5OcnPdToza2Ur_ki-It"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://docs.google.com/presentation/d/1GMVpvWiRnjHNO-bODq-U_SHttjpbLL_LCn3uJlGI13k/edit?usp=sharing"
+      }
+    ]
+  }
+}

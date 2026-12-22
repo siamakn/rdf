@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Tutorial Workflows (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Tutorial Workflows (Technical Article)",
+    "title": "NOMAD Tutorial Workflows",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-tutorial-workflows/latest/",
+    "language": "en",
+    "description": "A tutorial demonstrating workflow and project management in NOMAD\n\n    ℹ️ Note This tutorial was originally presented at the DPG Spring Meeting 2025. The original version can be found at Fairmat Tutorial DPG 2025. This version remains nearly identical, with some minor out-of-date information removed. References to the DPG remain within the tutorial project descriptions.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Scientific Use Cases",
+      "API"
+    ],
+    "keyword": [
+      "Workflows",
+      "Simulation"
+    ],
+    "date_created": "2025-06-20",
+    "date_modified": "2025-06-20",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-tutorial-workflows"
+      }
+    ]
+  }
+}

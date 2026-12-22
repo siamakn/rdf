@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "AreaC-DOC-parser-writing (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "AreaC-DOC-parser-writing (Technical Article)",
+    "title": "AreaC-DOC-parser-writing",
+    "identifier": "https://nomad-lab.eu/prod/rae/docs/developers.html",
+    "language": "en",
+    "description": "This repository updates and expands upon the \"how to write a parser\" documentation in the older NOMAD docs: https://nomad-lab.eu/prod/rae/docs/developers.html",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Git Repo"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Oasis Customization"
+    ],
+    "keyword": [
+      "Write Parser",
+      "Docker Compose",
+      "Install NOMAD"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2023-08-14",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaC-DOC-parser-writing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "Base Sections (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Base Sections (Technical Article)",
+    "title": "Base Sections",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/basesections.html",
+    "language": "en",
+    "description": "This reference page introduces the nomad.datamodel.metainfo.basesections package, which provides standardized base section definitions for use in materials science schemas. These base sections promote consistency, reusability, and interoperability across NOMAD schemas and enable advanced platform features such as workflow visualization. Developers are encouraged to inherit from these base sections when designing custom schemas to align with NOMADs core structure and ensure compatibility with built-in functionality.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "NOMAD Metainfo",
+      "Base Section",
+      "Built-in Schema",
+      "Write Schema Package",
+      "Custom YAML Schema"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-03-03",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

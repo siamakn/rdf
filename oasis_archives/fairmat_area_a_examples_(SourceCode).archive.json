@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Area A Examples (Source Code)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Area A Examples (Source Code)",
+    "title": "FAIRmat Area A Examples",
+    "identifier": "https://github.com/FAIRmat-NFDI/AreaA-Examples",
+    "language": "en",
+    "description": "This is a repository to support learning resources created by FAIRmat Area A such as NOMAD tutorials, users meeting sessions etc.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "Git Repo"
+    ],
+    "format": [
+      "Source Code"
+    ],
+    "license": [
+      "Undefined"
+    ],
+    "subject": [
+      "General NOMAD",
+      "ELN",
+      "Oasis Customization",
+      "Oasis Installation",
+      "NOMAD Plugins",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Base Section",
+      "Built-in Schema",
+      "Custom YAML Schema",
+      "Data Modeling",
+      "Develop Plugin",
+      "Data processing",
+      "Install Oasis",
+      "Install Plugin",
+      "NOMAD Metainfo",
+      "Parsers",
+      "Tabular Parser",
+      "Tabular Data",
+      "Tabular Parser YAML",
+      "Write Parser",
+      "Write Normalizer",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-06-12",
+    "date_modified": "2025-01-14"
+  }
+}

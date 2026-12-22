@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD plugin system (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD plugin system (Technical Article)",
+    "title": "NOMAD plugin system",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/plugin_system.html",
+    "language": "en",
+    "description": "This page introduces the NOMAD plugin system, which enables modular, customizable extensions to the NOMAD platform without modifying its core. It outlines how plugins are structured and integrated using distributions, entry points, and Python packaging. By leveraging entry points, users and developers can add new features such as parsers, schema packages, apps, and APIs. The page explains the architecture, configuration, lazy-loading mechanism, and discovery process of plugins, making it easier to adapt NOMAD to diverse research needs. It also provides guidance for writing, configuring, and loading plugins effectively.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Install Plugin",
+      "Write Schema Package",
+      "Write Parser",
+      "Write Normalizer",
+      "Write Example Upload",
+      "Write App"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2024-10-01",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

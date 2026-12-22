@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 13 Part 1: Introduction (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 13 Part 1: Introduction (Video File)",
+    "title": "FAIRmat Tutorial 13 Part 1: Introduction",
+    "identifier": "https://www.youtube.com/watch?v=0Jbf_d7N-_k",
+    "language": "en",
+    "description": "Opening the 13th FAIRmat Tutorial, Sebastian Brückner gives a general overview of the tutorial and the FAIRmat project.\n\nGitHub Repository: https://github.com/FAIRmat-NFDI/AreaA-Examples/tree/main/tutorial13\n\nFor more info on the FAIRmat tutorial series and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nWatch the rest of the tutorial here at    • FAIRmat Tutorial 13: NOMAD for Experi...  \n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence, the features, services, or interface may have changed since the time of the recording of this video. \n\nFor up-to-date information please consult our latest tutorials and the NOMAD documentation: https://nomad-lab.eu/prod/v1/docs/\n\n\nChapters:\n00:00 Introduction\n01:00 Who are we?\n03:14 NOMAD Oasis features\n07:50 RDM Infrastructure: Roles & Responsibilities\n09:04 Data Stewardship & FAIRmat\n11:05 Resources",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Introduction"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2024-06-11",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDVhfYbSU537bxdKI7oIbIT3"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/AreaA-Examples/blob/main/tutorial13/Tutorial13_NOMAD_15-05-24.pdf"
+      }
+    ]
+  }
+}

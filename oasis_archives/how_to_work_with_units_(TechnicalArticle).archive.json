@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "How to work with units (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to work with units (Technical Article)",
+    "title": "How to work with units",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/units.html",
+    "language": "en",
+    "description": "This documentation explains how units are handled in the NOMAD infrastructure, ensuring consistency and correctness in scientific data processing. It covers unit definitions using the Pint library, best practices for storing and displaying quantities with units, and how to use the nomad.units package to ensure interoperable unit conversions in Python. It also demonstrates how display units can differ from storage units, allowing user-specific preferences in the GUI via ELN annotations.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD"
+    ],
+    "keyword": [
+      "Units",
+      "SI Units",
+      "Scientific Units",
+      "Pint Library"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-04-17",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

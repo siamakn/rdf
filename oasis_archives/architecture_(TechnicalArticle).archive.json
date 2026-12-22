@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Architecture (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Architecture (Technical Article)",
+    "title": "Architecture",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/explanation/architecture.html",
+    "language": "en",
+    "description": "This page provides an overview of the architecture and technology stack behind NOMAD, a scalable and modular web platform for FAIR data management in materials science. It explains how NOMAD is structured as a containerized, cloud-enabled system composed of core servicessuch as the NOMAD app and processing workeralongside third-party components like MongoDB, Elasticsearch, RabbitMQ, and Keycloak.\n\nThe documentation covers the roles of each service, how tasks are queued and executed, and how the frontend and backend interact through APIs. It also introduces the software frameworks, programming languages, and development tools used to build, deploy, and maintain NOMAD, including Docker, Kubernetes, FastAPI, React, and Python.\n\nWhether running NOMAD locally or deploying it at scale, this page helps users, developers, and system administrators understand the infrastructure that powers NOMAD and how to manage and extend it effectively.",
+    "instructional_method": [
+      "Explanation"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "NOMAD App",
+      "NOMAD Worker"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2023-12-19",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

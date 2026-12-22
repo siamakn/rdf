@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 7: Uploading molecular dynamics data and examining the metadata (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 7: Uploading molecular dynamics data and examining the metadata (Video File)",
+    "title": "FAIRmat Tutorial 7: Uploading molecular dynamics data and examining the metadata",
+    "identifier": "https://www.youtube.com/watch?v=ZrXoIs4FMEo",
+    "language": "en",
+    "description": "In this guided Tutorial, Joseph Rudzinski talks about uploading molecular dynamics data and examining the metadata. \n-For more info on the FAIRmat tutorial series visit our website: https://www.fairmat-nfdi.eu/fairmat/o... \n\n    Watch the rest of this tutorial here at    • https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Upload Data",
+      "Simulation",
+      "Workflows"
+    ],
+    "date_created": "2025-05-21",
+    "date_modified": "2023-04-13",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDXxq37e6zp83q3XK32Sj6ES"
+      }
+    ]
+  }
+}

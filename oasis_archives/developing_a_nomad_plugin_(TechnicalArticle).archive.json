@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Developing a NOMAD Plugin (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Developing a NOMAD Plugin (Technical Article)",
+    "title": "Developing a NOMAD Plugin",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/develop_plugin.html",
+    "language": "en",
+    "description": "This tutorial guides you through the complete process of developing a NOMAD plugin using FAIRmat's official template. It covers repository setup with GitHub, generating plugin structure with Cookiecutter and Cruft, creating schema packages in YAML, converting them into Python classes, integrating them into a NOMAD-compatible plugin, and implementing custom normalizers. A practical example based on a sintering process is used to demonstrate schema definition, data parsing, and unit-aware normalization. This tutorial is ideal for researchers and developers aiming to extend NOMAD's data infrastructure with custom processing workflows.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "NOMAD Plugins"
+    ],
+    "keyword": [
+      "Develop Plugin",
+      "Install Plugin",
+      "Write Schema Package"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2024-06-05",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

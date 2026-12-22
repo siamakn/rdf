@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "entry_name": "NOMAD Perovskite Solar Cells Database (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "NOMAD Perovskite Solar Cells Database (Technical Article)",
+    "title": "NOMAD Perovskite Solar Cells Database",
+    "identifier": "https://fairmat-nfdi.github.io/nomad-perovskite-solar-cells-database/",
+    "language": "en",
+    "description": "Welcome to the NOMAD plugin for the Perovskite Solar Cell Database. This project aims to provide a FAIR and open-access interface for the perovskite solar cells database in NOMAD and related data sources. Additionally, it has data models and schemas for defining ions and halide hybrid-perovskite compositions. The data can be accessed via the NOMAD API and explored in the NOMAD Solar Cell Search App.",
+    "instructional_method": [
+      "Tutorial",
+      "How To",
+      "Explanation",
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "Self Learning"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC BY",
+      "Apache License 2.0"
+    ],
+    "subject": [
+      "Explore",
+      "Scientific Use Cases"
+    ],
+    "keyword": [
+      "Solar Cells",
+      "Perovskite Solar Cell Database"
+    ],
+    "date_created": "2025-06-19",
+    "date_modified": "2025-06-18",
+    "relations": [
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://github.com/FAIRmat-NFDI/nomad-perovskite-solar-cells-database"
+      }
+    ]
+  }
+}

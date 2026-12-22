@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "entry_name": "How to use base sections (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to use base sections (Technical Article)",
+    "title": "How to use base sections",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/customization/base_sections.html",
+    "language": "en",
+    "description": "This guide explains how to use and extend NOMADs base sections to create custom schemas for scientific data modeling. Built on an entity-activity framework, base sections such as Entity, Activity, Process, Measurement, and System provide reusable structure and semantics. The documentation details their inheritance, composition, and UML-based relationships, offering practical guidance for implementing lab instruments, materials, experiments, and processes. It also introduces the ReadableIdentifiers section for generating human-readable lab IDs and the nomad-material-processing plugin for specialized use cases.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Oasis Customization"
+    ],
+    "keyword": [
+      "Base Section",
+      "Custom YAML Schema",
+      "Data Modeling",
+      "Develop Plugin"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2024-11-18",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

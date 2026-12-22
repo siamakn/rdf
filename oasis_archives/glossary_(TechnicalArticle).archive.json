@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "Glossary (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Glossary (Technical Article)",
+    "title": "Glossary",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/reference/glossary.html",
+    "language": "en",
+    "description": "This reference page provides a comprehensive glossary of terms used throughout the NOMAD documentation and platform. It defines key concepts such as entries, uploads, parsers, schemas, quantities, and processed data, along with project-specific terminology like ELNs, plugins, and deployments. This glossary ensures consistent understanding of the NOMAD ecosystem among developers, data stewards, and users by clarifying domain-specific language and relationships within the NOMAD infrastructure.",
+    "instructional_method": [
+      "Reference"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "General NOMAD",
+      "Develop NOMAD"
+    ],
+    "keyword": [
+      "Introduction"
+    ],
+    "date_created": "2025-06-02",
+    "date_modified": "2025-04-25",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/index.html"
+      }
+    ]
+  }
+}

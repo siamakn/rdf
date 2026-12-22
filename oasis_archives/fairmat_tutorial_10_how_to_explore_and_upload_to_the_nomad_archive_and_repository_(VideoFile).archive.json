@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "entry_name": "FAIRmat Tutorial 10: How to explore and upload to the NOMAD Archive and Repository (Video File)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "FAIRmat Tutorial 10: How to explore and upload to the NOMAD Archive and Repository (Video File)",
+    "title": "FAIRmat Tutorial 10: How to explore and upload to the NOMAD Archive and Repository",
+    "identifier": "https://www.youtube.com/watch?v=tygk2IrZfLU",
+    "language": "en",
+    "description": "In this hands-on tutorial, José Pizarro demonstrates uploading and exploring data in NOMAD.\n\n    For more info on the FAIRmat tutorial series, and for access to the hands-on materials, visit our website: https://www.fairmat-nfdi.eu/fairmat/outreach-fairmat/tutorials-fairmat\n    Watch the rest of the tutorial here at    • FAIRmat Tutorial 10: FAIR electronic-...  \n\n\n\nDisclaimer: NOMAD is being continuously developed based on input and feedback from the scientific community. Hence the features, services or interface may have changed since the time of recording of this video. For up-to-date information please consult our latest tutorials and the NOMAD documentation https://nomad-lab.eu/prod/v1/docs/",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Intermediate"
+    ],
+    "learning_resource_type": [
+      "FAIRmat Tutorial"
+    ],
+    "format": [
+      "Video File"
+    ],
+    "license": [
+      "CC BY"
+    ],
+    "subject": [
+      "Explore",
+      "API"
+    ],
+    "keyword": [
+      "Upload Data",
+      "Supported Files",
+      "Filter Menu",
+      "Get DOI",
+      "Create Dataset",
+      "NORTH",
+      "Simulation"
+    ],
+    "date_created": "2025-05-19",
+    "date_modified": "2023-07-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://www.youtube.com/playlist?list=PLrRaxjvn6FDUsgbVpSBaqsdTI77PYEPPM"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/AreaC-Tutorial10_2023/part1/"
+      },
+      {
+        "relation_type": "isFormatOf",
+        "target_identifier": "https://fairmat-nfdi.github.io/AreaC-Tutorial10_2023/part2/"
+      }
+    ]
+  }
+}

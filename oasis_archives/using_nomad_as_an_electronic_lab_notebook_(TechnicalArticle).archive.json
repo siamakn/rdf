@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "entry_name": "Using NOMAD as an Electronic Lab Notebook (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "Using NOMAD as an Electronic Lab Notebook (Technical Article)",
+    "title": "Using NOMAD as an Electronic Lab Notebook",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/tutorial/NOMAD_ELN.html",
+    "language": "en",
+    "description": "This tutorial demonstrates how to use NOMADs built-in Electronic Lab Notebook (ELN) functionality to document experimental workflows. It guides users through creating structured entries for substances, samples, instruments, processes, and measurements using predefined schemas. The tutorial also explains how to interlink these entries into workflows, visualize them through interactive graphs, and group them under experiments. Additionally, it covers how to explore and filter ELN data efficiently using NOMADs search tools and customizable widgets. The tutorial is based on a real-world example involving polymer thin-film preparation and UV-Vis spectroscopy.",
+    "instructional_method": [
+      "Tutorial"
+    ],
+    "educational_level": [
+      "Beginner"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "ELN"
+    ],
+    "keyword": [
+      "Built-in Schema",
+      "Workflows",
+      "Data documentation"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-04-04",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "entry_name": "How to Update Oasis versions (Technical Article)"
+  },
+  "data": {
+    "m_def": "nomad_training_resources.schema_packages.schema_package.TrainingResource",
+    "entry_name": "How to Update Oasis versions (Technical Article)",
+    "title": "How to Update Oasis versions",
+    "identifier": "https://nomad-lab.eu/prod/v1/docs/howto/oasis/update.html",
+    "language": "en",
+    "description": "This guide explains how to update the software version of a NOMAD Oasis installation. It covers NOMADs versioning strategy (semantic versioning), and describes the relationship between software, configuration, and data versions. The document also includes step-by-step migration instructions for updating to newer NOMAD releases (e.g. 1.2.0, 1.2.2), including changes to plugins, archive formats, workflows, and JupyterHub. Guidance is also provided for safely upgrading from legacy versions (e.g. 0.8.x to 1.x) while preserving existing data.",
+    "instructional_method": [
+      "How To"
+    ],
+    "educational_level": [
+      "Advanced"
+    ],
+    "learning_resource_type": [
+      "NOMAD Documentation"
+    ],
+    "format": [
+      "Technical Article"
+    ],
+    "license": [
+      "CC0"
+    ],
+    "subject": [
+      "Oasis Installation",
+      "Oasis Configuration"
+    ],
+    "keyword": [
+      "Configure Oasis"
+    ],
+    "date_created": "2025-05-23",
+    "date_modified": "2025-01-17",
+    "relations": [
+      {
+        "relation_type": "isPartOf",
+        "target_identifier": "https://nomad-lab.eu/prod/v1/docs/"
+      }
+    ]
+  }
+}
